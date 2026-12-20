@@ -1,0 +1,621 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Technical MCQs — Deep Notes, Topic Map &amp; 45-Question Applied Bank</title><style>
+:root{--ink:#102033;--muted:#5e6c80;--teal:#0c7f71;--amber:#b56810;--line:#ddd6c8;--paper:#fbf9f4;--soft:#f3efe5;--coral:#b23b36;--violet:#4f3fa4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:#1b2636;font:15.5px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.page{max-width:980px;margin:0 auto;padding:34px 44px 80px;background:#fffdf9;box-shadow:0 8px 40px rgba(15,25,40,.08);min-height:100vh}
+.cover{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:22px}
+.cover .eyebrow{font:700 10.5px/1.4 Consolas,monospace;letter-spacing:.13em;color:var(--teal);text-transform:uppercase}
+.cover h1{font-size:31px;line-height:1.15;letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+.cover .meta{font:12px/1.5 Consolas,monospace;color:var(--muted)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.22;letter-spacing:-.02em}
+h2{font-size:23px;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 8px}
+h4{font-size:15.5px;margin:18px 0 6px}
+p{margin:8px 0}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid #b9e2db}
+strong{color:#0c1727}
+ul,ol{padding-left:1.35em;margin:8px 0}
+li{margin:4px 0}
+code{font:12.5px/1.5 Consolas,"Cascadia Code",monospace;background:#f1ede4;padding:1.5px 4px;border-radius:4px;color:#24364b}
+pre{background:#0d1a2b;color:#dbe7f4;padding:13px 15px;border-radius:9px;overflow-x:auto;font:12px/1.6 Consolas,"Cascadia Code",monospace;page-break-inside:avoid}
+pre code{background:none;color:inherit;padding:0;font:inherit}
+blockquote{margin:14px 0;padding:11px 15px;background:#eef9f6;border-left:4px solid var(--teal);border-radius:0 8px 8px 0;color:#17443e;font-size:14px}
+blockquote p{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:13px;line-height:1.5;page-break-inside:auto}
+thead{background:#102033;color:#fff}
+th{text-align:left;padding:8px 9px;font-weight:650;font-size:11.5px;letter-spacing:.02em;vertical-align:bottom}
+td{padding:8px 9px;border-bottom:1px solid #e8e2d7;vertical-align:top}
+tbody tr:nth-child(even){background:#fbf8f1}
+tr{page-break-inside:avoid}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.toc{background:#f5f1e8;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:18px 0 26px;font-size:13px}
+.toc .toc-title{font:700 10px/1.4 Consolas,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+.toc ul{margin:0;padding-left:16px}
+.toc .toc{border:0;background:transparent;padding:0;margin:0}
+.toc>ul{padding-left:0;list-style:none;padding-left:0}
+.toc li{margin:2px 0}
+.toc a{border:0;color:#163a55}
+.footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nav a{font:600 12px/1.2 "Segoe UI",sans-serif;border:1px solid var(--line);background:#fff;padding:7px 11px;border-radius:999px;color:var(--ink);text-decoration:none}
+.nav a:hover{border-color:var(--teal);color:var(--teal)}
+.nav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.index-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.idx-card{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f2;text-decoration:none;color:inherit}
+.idx-card:hover{border-color:var(--teal);background:#f3fbf9}
+.idx-card h3{margin:0 0 5px;font-size:17px}
+.idx-card p{margin:0;font-size:13px;color:var(--muted)}
+.idx-card .tag{font:700 9.5px/1 Consolas,monospace;letter-spacing:.1em;color:var(--teal);text-transform:uppercase;display:block;margin-bottom:6px}
+@media(max-width:760px){.page{padding:20px 16px 50px}.index-grid{grid-template-columns:1fr}.cover h1{font-size:25px}table{font-size:11.5px}th,td{padding:6px}}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .page{max-width:none;box-shadow:none;padding:0;background:#fff}
+  .nav,.no-print{display:none!important}
+  .toc{page-break-after:always;background:#fff}
+  h2{page-break-after:avoid;margin-top:20px}
+  h3{page-break-after:avoid}
+  pre,blockquote,table{page-break-inside:avoid}
+  a{color:#164b6b;border:0}
+  .cover h1{font-size:22pt}
+}
+</style></head><body><div class="page">
+<div class="nav no-print"><a href="index.html">Index</a><a href="00_MASTER_TOPIC_LIST.html">Master Topic List & Evidence Tracker</a><a href="01_AI_Literacy_Deep_Notes.html">AI Literacy</a><a href="02_Technical_Deep_Notes.html" class="active">Technical MCQs</a><a href="03_Coding_Deep_Notes.html">Coding Rounds</a></div>
+<header class="cover"><div class="eyebrow">Capgemini Exceller 2027 · Deep Notes Pack · Separate from the Prep Lab website</div><h1>Technical MCQs — Deep Notes, Topic Map &amp; 45-Question Applied Bank</h1><div class="meta">Compiled 20 Dec 2026 · candidate-reported tags [R]/[A]/[S] · not an official Capgemini document</div></header>
+<div class="toc"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#1-how-technical-mcqs-are-built">1. How technical MCQs are built</a></li>
+<li><a href="#2-programming-logic-pseudocode">2. Programming Logic &amp; Pseudocode</a></li>
+<li><a href="#3-data-structures-algorithms">3. Data Structures &amp; Algorithms</a></li>
+<li><a href="#4-dbms-sql-highest-yield-technical-area">4. DBMS &amp; SQL (highest-yield technical area)</a></li>
+<li><a href="#5-oop-c">5. OOP &amp; C++</a></li>
+<li><a href="#6-operating-systems-a">6. Operating Systems [A]</a></li>
+<li><a href="#7-computer-networks-apis-ra">7. Computer Networks &amp; APIs [R/A]</a></li>
+<li><a href="#8-software-engineering-git-devops-cloud-security">8. Software Engineering, Git, DevOps, Cloud &amp; Security</a></li>
+<li><a href="#9-rapid-fire-cheat-sheet">9. Rapid-Fire Cheat Sheet</a></li>
+<li><a href="#10-applied-question-bank-45-mcqs">10. Applied Question Bank — 45 MCQs</a></li>
+</ul>
+</div>
+</div>
+
+<p><strong>Separate deep-notes pack</strong> · Capgemini Exceller 2027 (core OA: 20 Technical MCQs + technical interview) · compiled 20 Dec 2026<br />
+Companion docs: <code>00_MASTER_TOPIC_LIST.md</code> · <code>01_AI_Literacy_Deep_Notes.md</code> · <code>03_Coding_Deep_Notes.md</code></p>
+<blockquote>
+<p><strong>Tags:</strong> <strong>[R]</strong> = reported by 2026 candidates/brief · <strong>[A]</strong> = adjacent/fair-game topic not specifically recalled · <strong>[S]</strong> = stretch/awareness.<br />
+<strong>2026 signal:</strong> candidates most often named <strong>SQL/DBMS</strong> (joins, indexing, ranking, query optimization), <strong>DSA as MCQs</strong>, <strong>pseudocode/OOP/C++</strong>, then CN/OS/APIs/cloud/Git/DevOps/testing. The [A] sections below cover the “not mentioned by candidates but standard” material: OS, transactions/isolation, normalization, linked lists/trees/heaps/DP, security, SDLC, observability.</p>
+</blockquote>
+<hr />
+<h2 id="1-how-technical-mcqs-are-built">1. How technical MCQs are built</h2>
+<p>Expect three styles: <strong>(1) trace/output</strong>, <strong>(2) pick the right concept/data structure/clause</strong>, <strong>(3) applied scenario/trade-off</strong>. Tricks are usually boundary conditions, one changed keyword (<code>LEFT</code> vs <code>INNER</code>, <code>WHERE</code> vs <code>HAVING</code>, <code>&gt;</code> vs <code>&gt;=</code>), or “best first fix” in an engineering situation.</p>
+<p><strong>Answer strategy:</strong> write down invariants → test the smallest boundary input → eliminate options that are absolute or solve the wrong layer → choose the simplest correct tool.</p>
+<hr />
+<h2 id="2-programming-logic-pseudocode">2. Programming Logic &amp; Pseudocode</h2>
+<ul>
+<li><strong>Trace with a table:</strong> columns for each changing variable. Test loop condition before body; update happens after body (unless <code>continue</code>/<code>break</code>).</li>
+<li><strong>Loop counts:</strong> <code>for(i=0;i&lt;n;i++)</code> → n iterations; nested <code>for(j=i;j&lt;n;j++)</code> → n(n+1)/2 = O(n²) but exact count differs from n². <code>break</code> exits only the innermost loop.</li>
+<li><strong>Integer division/modulo:</strong> C/C++/Java truncate toward zero (<code>-7/2 = -3</code>, <code>-7%2 = -1</code>); Python floors (<code>-7//2 = -4</code>, <code>-7%2 = 1</code>). Always check language in the stem.</li>
+<li><strong>Short-circuit:</strong> <code>a &amp;&amp; b</code> skips <code>b</code> if <code>a</code> false; <code>a || b</code> skips <code>b</code> if <code>a</code> true. Bitwise <code>&amp;</code>/<code>|</code> evaluate both. This often prevents divide-by-zero/NPE.</li>
+<li><strong>Increment:</strong> <code>a[i++]</code> indexes with old <code>i</code>, then increments. <code>++i</code> increments first. Avoid modifying the same variable twice in one expression (undefined behaviour in C/C++).</li>
+<li><strong>Pass-by-value vs reference:</strong> primitives passed by value are copies; C++ <code>&amp;</code>/pointer parameters mutate caller; Java passes object references by value (you can mutate object state, not reassign caller’s variable). Arrays/objects passed to functions can usually be mutated.</li>
+<li><strong>Recursion:</strong> needs shrinking input + reachable base case; each call uses stack space; depth n → O(n) stack (stack overflow risk). Draw call tree for n=3/4.</li>
+<li><strong>Overflow:</strong> signed 32-bit int max ≈ 2.15×10^9; 20! ≈ 2.43×10^18 fits signed 64-bit (<code>long long</code>/<code>int64_t</code>), 21! overflows 64-bit. Use 64-bit or BigInteger; check <code>mid = lo + (hi-lo)/2</code>.</li>
+<li><strong>Floating point [A]:</strong> <code>0.1 + 0.2 != 0.3</code> exactly; don’t compare floats with <code>==</code>; use epsilon. Money → integer cents/BigDecimal.</li>
+<li><strong>Bitwise [S]:</strong> <code>x &amp; (x-1)</code> clears lowest set bit; power of two iff <code>x&gt;0 &amp;&amp; (x &amp; (x-1)) == 0</code>; XOR finds single unpaired number; left shift <code>&lt;&lt; 1</code> multiplies by 2 (watch overflow).</li>
+</ul>
+<hr />
+<h2 id="3-data-structures-algorithms">3. Data Structures &amp; Algorithms</h2>
+<h3 id="31-complexity-constraints">3.1 Complexity &amp; constraints</h3>
+<table>
+<thead>
+<tr>
+<th>Complexity</th>
+<th>Typical n it handles (≈)</th>
+<th>Typical pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O(1)</td>
+<td>any</td>
+<td>hash lookup, math formula</td>
+</tr>
+<tr>
+<td>O(log n)</td>
+<td>up to 10^18/10^9</td>
+<td>binary search, balanced tree, heap op</td>
+</tr>
+<tr>
+<td>O(n)</td>
+<td>up to 10^7–10^8</td>
+<td>two pointers, sliding window, stack, hash, prefix sum</td>
+</tr>
+<tr>
+<td>O(n log n)</td>
+<td>up to 10^6</td>
+<td>sort, heap top-K, divide &amp; conquer</td>
+</tr>
+<tr>
+<td>O(n²)</td>
+<td>up to ~2000–5000</td>
+<td>nested loops, simple DP, all pairs</td>
+</tr>
+<tr>
+<td>O(2^n) / O(n!)</td>
+<td>n ≤ 20–22 / 10</td>
+<td>subsets/backtracking/permutations</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Space:</strong> count auxiliary memory, recursion stack, and input/output arrays separately. <strong>Amortised:</strong> dynamic array <code>push_back</code> is O(1) amortised; a single resize is O(n).</p>
+<h3 id="32-core-patterns">3.2 Core patterns</h3>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Trigger in question</th>
+<th>Structure</th>
+<th>Complexity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hash map/set</td>
+<td>frequency, duplicates, pair sum, grouping, seen-before</td>
+<td>unordered_map/set</td>
+<td>O(n) average</td>
+</tr>
+<tr>
+<td>Two pointers</td>
+<td>sorted pair sum, palindrome, remove duplicates, container water</td>
+<td>indices</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Sliding window</td>
+<td>longest/shortest subarray/substring with condition, fixed k</td>
+<td>window + map/count</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Prefix sum/product</td>
+<td>subarray sum = k, range sum, product except self, divisible by k</td>
+<td>prefix array/map</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Stack</td>
+<td>matching brackets, undo, previous/next greater/smaller, histogram</td>
+<td>stack</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Queue/deque</td>
+<td>BFS, sliding-window maximum, level order</td>
+<td>queue/deque</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Binary search</td>
+<td>sorted search, first/last, answer-space minimisation</td>
+<td>low/high</td>
+<td>O(log n) or O(n log range)</td>
+</tr>
+<tr>
+<td>Heap / top-K</td>
+<td>K largest/smallest/frequent, merge K lists, running median</td>
+<td>min/max-heap</td>
+<td>O(n log k)</td>
+</tr>
+<tr>
+<td>Linked list pointers</td>
+<td>cycle, middle, reverse, merge, nth from end</td>
+<td>fast/slow, dummy node</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Trees</td>
+<td>sorted BST, depth, LCA, path, validation</td>
+<td>recursion/queue</td>
+<td>O(n)</td>
+</tr>
+<tr>
+<td>Graphs</td>
+<td>connectivity, shortest unweighted, ordering, components</td>
+<td>BFS/DFS, topo</td>
+<td>O(V+E)</td>
+</tr>
+<tr>
+<td>Greedy</td>
+<td>intervals, scheduling, min coins (canonical), jumps</td>
+<td>sort/heap</td>
+<td>O(n log n)</td>
+</tr>
+<tr>
+<td>DP</td>
+<td>overlapping subproblems, count ways/min cost/max value</td>
+<td>memo/table</td>
+<td>states × transition</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-sorting-searching">3.3 Sorting &amp; searching</h3>
+<table>
+<thead>
+<tr>
+<th>Sort</th>
+<th>Best</th>
+<th>Average</th>
+<th>Worst</th>
+<th>Space</th>
+<th>Stable?</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bubble</td>
+<td>O(n) w/ flag</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(1)</td>
+<td>Yes</td>
+<td>adjacent swaps</td>
+</tr>
+<tr>
+<td>Selection</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(1)</td>
+<td>No*</td>
+<td>few swaps</td>
+</tr>
+<tr>
+<td>Insertion</td>
+<td>O(n)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(1)</td>
+<td>Yes</td>
+<td>great for nearly sorted/online</td>
+</tr>
+<tr>
+<td>Merge</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n)</td>
+<td>Yes</td>
+<td>linked lists, external sort</td>
+</tr>
+<tr>
+<td>Quick</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n²)</td>
+<td>O(log n)</td>
+<td>No</td>
+<td>worst when pivots unbalanced; randomise pivot</td>
+</tr>
+<tr>
+<td>Heap</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(1)</td>
+<td>No</td>
+<td>in-place, not cache-friendly</td>
+</tr>
+</tbody>
+</table>
+<p>*Stable if implemented with shifting instead of swapping. <strong>Binary search:</strong> sorted/monotonic predicate; lower_bound = first index with <code>a[i] &gt;= x</code>; upper_bound = first <code>&gt; x</code>; first occurrence keeps searching left after a match. <strong>BFS</strong> queue = shortest unweighted path; <strong>DFS</strong> recursion/stack = reachability/components/backtracking. <strong>Dijkstra</strong> requires non-negative weights; <strong>Bellman-Ford</strong> handles negatives (O(VE)); <strong>MST</strong> Prim/Kruskal; <strong>topological sort</strong> only DAG (Kahn's indegree/BFS or DFS finish order). <strong>DP:</strong> define state, transition, base, order; 0/1 knapsack iterates capacity downward for 1D; LCS 2D table; LIS O(n log n) with patience; don’t use DP when greedy is provably valid.</p>
+<hr />
+<h2 id="4-dbms-sql-highest-yield-technical-area">4. DBMS &amp; SQL (highest-yield technical area)</h2>
+<h3 id="41-relational-foundations">4.1 Relational foundations</h3>
+<ul>
+<li><strong>Keys:</strong> super key (any unique identifier), candidate key (minimal), primary key (chosen candidate; unique + NOT NULL, one per table), alternate key (other candidate), foreign key (references PK/unique; enforces referential integrity, can be NULL unless constrained), composite key (multi-column). <code>UNIQUE</code> allows NULLs in many engines.</li>
+<li><strong>Constraints:</strong> NOT NULL, UNIQUE, CHECK, DEFAULT, PK, FK (<code>ON DELETE/UPDATE CASCADE/SET NULL/RESTRICT</code>).</li>
+<li><strong>NULL:</strong> means unknown, not 0/empty. <code>col = NULL</code> is unknown; use <code>IS NULL</code>. <code>COUNT(*)</code> rows; <code>COUNT(col)</code> non-null; <code>AVG/SUM</code> ignore NULLs. <code>NOT IN (subquery with NULL)</code> yields no rows → use <code>NOT EXISTS</code>. <code>NULL = NULL</code> isn’t true (use <code>IS NOT DISTINCT FROM</code> where supported).</li>
+<li><strong>Normalization:</strong> <strong>1NF</strong> atomic values; <strong>2NF</strong> 1NF + no partial dependency on part of a composite key; <strong>3NF</strong> 2NF + no transitive dependency (non-key → non-key); <strong>BCNF</strong> every determinant is a candidate key. <strong>Denormalization</strong> intentionally duplicates for read speed/analytics. OLTP (normalized transactions) vs OLAP (star schema/warehouse).</li>
+<li><strong>ER basics [S]:</strong> entity, attribute, relationship, cardinality (1:1, 1:N, M:N via junction table), weak entity.</li>
+</ul>
+<h3 id="42-sql-logical-execution-order">4.2 SQL logical execution order</h3>
+<p><code>FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT (aliases, window functions) → DISTINCT → ORDER BY → LIMIT/OFFSET</code></p>
+<p><code>WHERE</code> filters rows before grouping and <strong>cannot</strong> use aggregate functions; <code>HAVING</code> filters groups after aggregation. You can’t reference a SELECT alias in WHERE (most engines) but can in ORDER BY.</p>
+<h3 id="43-joins-query-patterns">4.3 Joins &amp; query patterns</h3>
+<ul>
+<li><strong>INNER JOIN:</strong> matching rows only. <strong>LEFT JOIN:</strong> all left rows + NULL right. <strong>RIGHT JOIN:</strong> mirror. <strong>FULL OUTER:</strong> both. <strong>CROSS JOIN:</strong> Cartesian product. <strong>SELF JOIN:</strong> same table with aliases (employee–manager, pairs).</li>
+<li><strong>Unmatched rows:</strong> <code>A LEFT JOIN B ON … WHERE b.key IS NULL</code>. A filter on B in WHERE after LEFT JOIN removes NULL-extended rows → effectively INNER; put it in ON if you must preserve all A rows.</li>
+<li><strong>Aggregate:</strong> <code>GROUP BY dept_id HAVING AVG(salary) &gt; 80000</code>. Every non-aggregated SELECT column should be grouped or aggregated.</li>
+<li><strong>Above department average:</strong> join to <code>(SELECT dept_id, AVG(salary) avg_sal FROM emp GROUP BY dept_id)</code> or <code>AVG(salary) OVER (PARTITION BY dept_id)</code>.</li>
+<li><strong>Nth highest with ties:</strong> <code>DENSE_RANK() OVER (ORDER BY salary DESC) = n</code>; without ties <code>LIMIT 1 OFFSET n-1</code>; <code>MAX(salary) WHERE salary &lt; (SELECT MAX(salary) …)</code> gives 2nd highest distinct.</li>
+<li><strong>Ranking:</strong> <code>ROW_NUMBER()</code> unique sequential; <code>RANK()</code> ties share rank then gap (1,1,3); <code>DENSE_RANK()</code> ties share, no gap (1,1,2).</li>
+<li><strong>CTE vs subquery:</strong> CTE (<code>WITH</code>) improves readability/reuse; recursive CTE for hierarchies; optimizer may inline. <strong>UNION</strong> removes duplicates (sort/hash); <strong>UNION ALL</strong> keeps all (faster). <strong>EXISTS</strong> stops at first match, often good for semi-joins; <code>IN</code> works but watch NULLs. <strong>Correlated subquery</strong> references outer row (can be O(n²) without index).</li>
+<li><strong>Window functions [A]:</strong> <code>SUM() OVER (PARTITION BY … ORDER BY …)</code> running total; <code>LAG/LEAD</code> previous/next row; <code>NTILE</code>; unlike GROUP BY, they keep rows.</li>
+<li><strong>DML/DDL:</strong> DELETE (row-wise, WHERE, triggers, rollback-able), TRUNCATE (all rows, fast, DDL, resets identity in many DBs, usually no WHERE/triggers), DROP (removes table structure). <code>ALTER</code> changes schema. <code>GRANT/REVOKE</code> DCL; <code>COMMIT/ROLLBACK/SAVEPOINT</code> TCL.</li>
+<li><strong>Views:</strong> virtual table from a query; simplifies access/security; simple views may be updatable; materialized views store results (refresh needed). <strong>Stored procedures/functions:</strong> precompiled logic near data; triggers run automatically on events (use sparingly).</li>
+</ul>
+<h3 id="44-indexes-optimization-r">4.4 Indexes &amp; optimization [R]</h3>
+<ul>
+<li><strong>B+ tree index:</strong> balanced, range scans + equality O(log n); data warehouses may use bitmap/hash. <strong>Clustered index</strong> determines physical row order (usually PK; one per table; InnoDB stores rows in PK order); <strong>non-clustered/secondary</strong> stores key + row locator; many allowed.</li>
+<li><strong>Composite index <code>(a,b,c)</code>:</strong> leftmost prefix rule — helps predicates on <code>(a)</code>, <code>(a,b)</code>, <code>(a,b,c)</code>; equality then range (<code>a=5 AND b&gt;10</code>) works well; skipping <code>a</code> (only <code>b</code>) does not seek. Column order matters.</li>
+<li><strong>Covering index:</strong> contains all columns needed by query → index-only scan. <strong>Selectivity:</strong> high-cardinality columns benefit more; low-selectivity booleans less.</li>
+<li><strong>Costs:</strong> every INSERT/UPDATE/DELETE maintains indexes → slower writes, disk/memory. Unused indexes are pure overhead. Functions/arithmetic on indexed column in WHERE (<code>WHERE YEAR(created_at)=2026</code>, <code>WHERE salary+0=…</code>) can disable index use → rewrite range predicate. Leading wildcard <code>LIKE '%abc'</code> can’t use a B-tree for seek. <code>SELECT *</code> fetches unneeded columns; avoid N+1 queries (ORM fetch parent + one query per child → use JOIN/eager loading/batch).</li>
+<li><strong>Optimization workflow:</strong> <code>EXPLAIN</code>/execution plan → find full scans/high rows examined/sorts → add/adjust indexes, rewrite query, avoid N+1, paginate (keyset &gt; huge OFFSET), cache where appropriate, keep statistics updated. More indexes ≠ faster overall.</li>
+</ul>
+<h3 id="45-transactions-concurrency-nosql-a">4.5 Transactions, concurrency &amp; NoSQL [A]</h3>
+<ul>
+<li><strong>ACID:</strong> Atomicity (all-or-nothing/undo log), Consistency (constraints/valid state), Isolation (concurrent transactions don’t corrupt), Durability (committed survives crash/redo log/WAL).</li>
+<li><strong>Anomalies:</strong> dirty read (read uncommitted), non-repeatable read (same row changes), phantom read (new rows satisfy predicate), lost update (two read-modify-write overwrite).</li>
+<li><strong>Isolation levels:</strong> READ UNCOMMITTED (all anomalies possible) → READ COMMITTED (no dirty reads; Oracle/Postgres default) → REPEATABLE READ (no non-repeatable; phantoms possible in theory; MySQL InnoDB uses next-key locks/MVCC) → SERIALIZABLE (none; slowest). Know the trade-off: consistency vs concurrency.</li>
+<li><strong>Locks/deadlock:</strong> shared/exclusive; two-phase locking; deadlock = circular wait; DB detects and aborts one victim; prevention = consistent lock ordering, short transactions, timeouts.</li>
+<li><strong>NoSQL [S]:</strong> key-value (Redis, DynamoDB), document (MongoDB), column-family (Cassandra/HBase), graph (Neo4j). Choose document/flexible schema for evolving aggregates; graph for relationships; key-value for caching/simple lookups; relational for transactions/joins/integrity. <strong>CAP awareness:</strong> during a network partition choose consistency or availability; PACELC adds latency trade-off. Replication (read scaling/failover; async lag/stale reads) vs sharding (horizontal partition; choose shard key; cross-shard joins/transactions hard).</li>
+</ul>
+<hr />
+<h2 id="5-oop-c">5. OOP &amp; C++</h2>
+<h3 id="51-pillars-concepts">5.1 Pillars &amp; concepts</h3>
+<ul>
+<li><strong>Encapsulation:</strong> bundle state + methods, hide invariants behind interface (private balance, validated withdraw). <strong>Abstraction:</strong> expose essential behaviour, hide implementation (interface/abstract class). <strong>Inheritance:</strong> is-a reuse/extension. <strong>Polymorphism:</strong> one interface, many forms (compile-time overloading/templates; runtime virtual functions).</li>
+<li><strong>Class vs object:</strong> blueprint vs instance. <strong>Constructor:</strong> initialises object, same name as class, no return type, can overload; default/copy/parameterised; initializer list for const/reference members. <strong>Destructor:</strong> cleanup, <code>~Class()</code>, no params, one per class. <strong>Order:</strong> base constructor → derived constructor → derived destructor → base destructor.</li>
+<li><strong>Access:</strong> <code>private</code> (class only), <code>protected</code> (class + derived), <code>public</code> (all); <code>friend</code> breaks encapsulation deliberately; <code>static</code> belongs to class (one copy, no <code>this</code>); <code>const</code> method doesn’t modify object; <code>final</code> (C++/Java)/<code>sealed</code> prevents override/inherit.</li>
+<li><strong>Overloading vs overriding:</strong> overloading = same name, different parameters, same scope, compile-time; overriding = derived redefines base <code>virtual</code> with identical signature, runtime dispatch through base pointer/reference. Return-type-only difference is illegal. C++ <code>override</code> keyword catches mismatches (e.g., missing <code>const</code> → accidental hiding).</li>
+<li><strong>Virtual functions &amp; vtable:</strong> base declares <code>virtual</code>; object has vptr → vtable of most-derived overrides; call via base pointer/reference dispatches dynamically. Without <code>virtual</code>, resolved by static type. Default arguments resolved statically; constructors/destructors calling virtual functions use current-construction type (don’t call pure virtual from ctor/dtor).</li>
+<li><strong>Virtual destructor:</strong> if a class is meant to be deleted through base pointer and has virtual functions, destructor must be <code>virtual</code>; otherwise derived destructor is skipped → leak/undefined behaviour. <code>virtual ~Base() = default;</code>.</li>
+<li><strong>Pure virtual/abstract:</strong> <code>virtual void f() = 0;</code> makes class abstract (can’t instantiate; can hold pointers/references; may have data/implemented methods). Derived must override all pure virtuals or remain abstract. <strong>Interface:</strong> contract with no state (Java interface; C++ abstract class with pure virtuals). Use abstract class for shared fields/partial implementation, interface for capability.</li>
+<li><strong>Java/C++ differences [S]:</strong> Java has no pointers (references), single class inheritance + multiple interfaces; C++ supports multiple inheritance → diamond ambiguity → virtual inheritance; Java <code>super</code>/C++ <code>Base::</code>; Java GC vs C++ manual/RAII/smart pointers (<code>unique_ptr</code>, <code>shared_ptr</code>, <code>weak_ptr</code> to break cycles).</li>
+<li><strong>Shallow vs deep copy:</strong> default copy copies pointer addresses (both objects share memory → double free/mutation); deep copy allocates new resource. Rule of three/five (copy ctor, copy assign, dtor, move ctor, move assign).</li>
+<li><strong>Composition vs inheritance:</strong> has-a vs is-a; composition is more flexible, avoids fragile base class/diamond. <strong>SOLID [A]:</strong> Single responsibility, Open/closed, Liskov substitution, Interface segregation, Dependency inversion. <strong>Design patterns [S]:</strong> know names/one-liners: Factory, Singleton (global state caveats), Observer, Strategy, Decorator, Adapter, MVC.</li>
+</ul>
+<h3 id="52-quick-output-templates">5.2 Quick output templates</h3>
+<ul>
+<li><code>Base* p = new Derived(); p-&gt;show();</code> → <strong>Base</strong> if <code>show()</code> not virtual, <strong>Derived</strong> if virtual.</li>
+<li>With virtual destructor <code>B(){cout&lt;&lt;"B";} D(){cout&lt;&lt;"D";} ~D(){"d"} ~B(){"b"}</code>: <code>B* p=new D(); delete p;</code> → <strong>BDdb</strong>. Without virtual dtor → only <code>Bb</code> (UB).</li>
+<li><code>Animal a;</code> with pure virtual → compile error. Derived missing override → still abstract.</li>
+</ul>
+<hr />
+<h2 id="6-operating-systems-a">6. Operating Systems [A]</h2>
+<ul>
+<li><strong>Process vs thread:</strong> process = program in execution with own address space, resources, PCB; threads = lightweight execution units within a process sharing code/data/heap/files but with own registers, stack, PC, thread ID. Context switch between processes heavier (page tables/TLB) than threads. IPC: pipes, message queues, shared memory (fastest, needs synchronisation), sockets, signals.</li>
+<li><strong>Process states:</strong> new → ready → running → waiting/blocked → terminated; interrupts/preemption move running→ready.</li>
+<li><strong>Scheduling:</strong> FCFS (convoy effect), SJF (optimal avg waiting but starvation; needs burst estimate), SRTN preemptive, Priority (starvation → aging), Round Robin (time quantum; responsive; quantum too small = overhead, too large = FCFS), Multilevel feedback queues. Metrics: waiting, turnaround (<code>completion - arrival</code>), response, throughput. Know how to draw Gantt chart for RR/FCFS.</li>
+<li><strong>Synchronisation:</strong> critical section requirements: mutual exclusion, progress, bounded waiting. Race condition = outcome depends on interleaving. Mutex (binary lock ownership), semaphore (integer counter, wait/P and signal/V; binary vs counting), monitor (condition variables + mutex), spinlock (busy-wait, useful when wait short/multicore). Classic problems [S]: producer–consumer (bounded buffer), readers–writers, dining philosophers.</li>
+<li><strong>Deadlock:</strong> four Coffman conditions — mutual exclusion, hold and wait, no preemption, circular wait — all must hold. Handling: prevention (break a condition, e.g., consistent lock ordering/request all at once), avoidance (safe state/Banker’s algorithm; resource allocation graph), detection + recovery (abort/rollback victim), ignore (Ostrich; common in general OS). Distinguish deadlock from starvation (never scheduled) and livelock (busy changing state, no progress).</li>
+<li><strong>Memory:</strong> logical vs physical; MMU; contiguous allocation → external fragmentation; paging (fixed-size pages/frames, page table, internal fragmentation), segmentation (variable, logical units, external fragmentation); TLB cache for translations; page fault → load page from disk (demand paging); thrashing = excessive paging due to too many processes/few frames → reduce multiprogramming or add memory; working set. Virtual memory gives isolation + illusion of more memory. Stack (function frames, local vars, grows down) vs heap (dynamic allocation, grows up, fragmentation).</li>
+<li><strong>File systems/I/O [S]:</strong> inode stores metadata + pointers to data blocks (name kept in directory); contiguous/linked/indexed allocation; RAID 0 stripe (speed, no redundancy), RAID 1 mirror, RAID 5 parity. Caching/locality (temporal/spatial) underpins CPU caches, TLB, page cache.</li>
+</ul>
+<hr />
+<h2 id="7-computer-networks-apis-ra">7. Computer Networks &amp; APIs [R/A]</h2>
+<ul>
+<li><strong>Layers:</strong> OSI 7 (Physical, Data Link, Network, Transport, Session, Presentation, Application) vs TCP/IP 4/5 (Network Access/Link, Internet, Transport, Application; Physical+Link). Encapsulation: data → segment (TCP) → packet (IP) → frame (Link) → bits. Devices: hub (L1), switch/bridge (L2 MAC), router (L3 IP), gateway/proxy/L4 load balancer (various).</li>
+<li><strong>TCP vs UDP:</strong> TCP connection-oriented, reliable, ordered, flow control (window), congestion control (slow start, AIMD), 3-way handshake SYN → SYN-ACK → ACK, 4-way close; used by HTTP/1–2, SMTP, SSH, file transfer. UDP connectionless, no delivery/order guarantees, low overhead, no handshake; used by DNS (mostly), DHCP, VoIP, games, streaming, QUIC/HTTP3. TCP “reliable” doesn’t prevent application duplicates — hence idempotency.</li>
+<li><strong>Addressing:</strong> IPv4 32-bit dotted decimal, IPv6 128-bit hex; private ranges 10/8, 172.16/12, 192.168/16; NAT maps private→public; CIDR <code>/24</code> = 256 addresses (254 usable) on IPv4; subnet mask separates network/host; ARP resolves IP→MAC on local network; DNS resolves name→IP (hierarchy: root → TLD → authoritative; recursive resolver + caching with TTL); DHCP assigns IP/gateway/DNS; ICMP for ping/traceroute.</li>
+<li><strong>HTTP:</strong> stateless request/response over TCP (HTTP/2 multiplexes streams over one connection; HTTP/3 over QUIC/UDP). Methods: GET (safe, idempotent, cacheable), POST (create/process, neither safe nor idempotent by default), PUT (full replace, idempotent), PATCH (partial, not necessarily idempotent/safe), DELETE (idempotent), HEAD, OPTIONS (CORS preflight). Safe = doesn’t change server state; idempotent = repeated identical requests have same effect as one.</li>
+<li><strong>Status codes:</strong> 200 OK, 201 Created, 204 No Content; 301/302/304; 400 Bad Request, 401 Unauthenticated, 403 Forbidden, 404 Not Found, 405 Method Not Allowed, 408 Timeout, 409 Conflict, 410 Gone, 412 Precondition Failed, 415 Unsupported Media Type, 422 Unprocessable Entity, 429 Too Many Requests; 500 Internal Server Error, 502 Bad Gateway, 503 Service Unavailable, 504 Gateway Timeout.</li>
+<li><strong>Headers/cookies/auth:</strong> Content-Type, Accept, Authorization, Cache-Control, ETag/If-None-Match (304), CORS (<code>Access-Control-Allow-Origin/Methods/Headers</code>, preflight OPTIONS; enforced by browser; <code>*</code> incompatible with credentials). Cookies store session ID; set <code>HttpOnly</code>, <code>Secure</code>, <code>SameSite</code>. <strong>Authentication</strong> proves identity (password, OAuth, JWT, MFA); <strong>authorization</strong> decides permissions (RBAC/ABAC). JWT = signed claims (not encrypted; don’t store secrets; validate signature/exp/aud); OAuth2 = delegated authorization framework (authorization code + PKCE for web/mobile, client credentials for service); API key identifies app/project, not a user session; access token is scoped, time-limited.</li>
+<li><strong>HTTPS/TLS:</strong> TLS handshake authenticates server cert (CA chain), negotiates keys, provides confidentiality + integrity; symmetric encryption for data after asymmetric key exchange. HTTPS does not prevent SQLi/XSS/broken authorization.</li>
+<li><strong>REST &amp; API design:</strong> resources/URIs, HTTP verbs, statelessness, representations (JSON), standard statuses; versioning (<code>/v1</code> or header); pagination (offset/limit or cursor/keyset); filtering/sorting; rate limiting (429 + Retry-After/token bucket); caching; retries with backoff+jitter; idempotency keys for POST payments/orders; webhooks (signed); GraphQL (single endpoint, client-specified fields; caching/complexity challenges) and gRPC (HTTP/2 + protobuf, internal service RPC) awareness. Load balancer (L4/L7, health checks), reverse proxy (TLS termination, caching/compression), API gateway (auth, rate limits, routing), CDN (edge static content), WebSocket (full-duplex after HTTP upgrade for real-time).</li>
+</ul>
+<hr />
+<h2 id="8-software-engineering-git-devops-cloud-security">8. Software Engineering, Git, DevOps, Cloud &amp; Security</h2>
+<ul>
+<li><strong>SDLC:</strong> requirements → design → implementation → testing → deployment → maintenance; Waterfall (sequential, fixed requirements) vs Agile (iterative, feedback); Scrum (sprints, roles PO/SM/dev, backlog, daily standup, review, retro, velocity, story points) vs Kanban (continuous flow, WIP limits). Estimation: story points vs hours; tech debt; code review.</li>
+<li><strong>Git:</strong> snapshot-based DAG; working dir → staging (index) → local repo → remote. <code>commit</code>, <code>branch</code>, <code>checkout/switch</code>, <code>merge</code> (merge commit, preserves history), <code>rebase</code> (replays commits → linear history, <strong>rewrites hashes</strong>; never rebase shared public branches), <code>cherry-pick</code> (copy a commit), <code>stash</code>, <code>fetch</code> vs <code>pull</code> (fetch+merge), <code>tag</code>. <strong>Undo:</strong> <code>revert</code> creates inverse commit (safe on shared branch); <code>reset --soft/--mixed/--hard</code> moves branch pointer (hard discards changes; local only); <code>restore</code> working file; <code>amend</code> rewrites last commit (not pushed/shared). Conflicts: edit markers, <code>git add</code>, continue/rebase/merge. <code>.gitignore</code> for build/secret files; PR reviews; feature branch workflow.</li>
+<li><strong>CI/CD:</strong> continuous integration (frequent merges + automated build/tests), continuous delivery (always releasable, manual approve), deployment (auto to prod). Pipeline: checkout → install/cache → lint/typecheck → unit/integration tests (parallel/shard) → security/dependency scan → build artifact/image → deploy staging → smoke/E2E → deploy prod (blue-green: two envs switch; canary: small % traffic; rolling; feature flags decouple deploy/release). Pipeline slowness: profile bottleneck, cache deps, parallelise, impacted tests on PR + nightly full suite, don’t skip quality gates.</li>
+<li><strong>Containers/cloud:</strong> Docker image (immutable layers; Dockerfile) vs container (running instance; shares host kernel; namespaces/cgroups isolation) vs VM (hypervisor + guest OS, heavier, stronger isolation). Registry pushes/pulls; volumes for persistence; orchestration (Kubernetes: pods, deployments, services, scaling/self-healing; awareness [S]). Cloud models: IaaS (VMs/network/storage; you manage OS+app), PaaS (provider manages OS/runtime; you deploy code), SaaS (finished app), FaaS/serverless (event functions, scale-to-zero, cold starts). Auto-scaling, load balancers, object storage, managed DBs; shared responsibility (provider secures cloud, customer secures data/IAM/config).</li>
+<li><strong>Resilience &amp; observability [A]:</strong> timeout; retry only idempotent/with key + exponential backoff + jitter + cap; circuit breaker (closed→open→half-open); bulkhead; rate limiting/load shedding; graceful degradation. Logs (structured, request IDs, levels, no secrets/PII), metrics (latency/error rate/traffic/saturation — RED/USE), traces (distributed spans), health checks, alerting on symptoms/SLOs. Cache strategies: cache-aside (lazy), read-through, write-through (sync both), write-behind (async, risk), TTL + invalidation/versioned keys; cache stampede mitigation; Redis eviction. Message queues (Kafka/RabbitMQ/SQS): async decoupling, buffering, retries/DLQ, at-least-once → idempotent consumers; at-most-once vs exactly-once caveats. Monolith vs microservices (independent deploy/scaling vs distributed complexity); CAP/PACELC.</li>
+<li><strong>Security:</strong> <strong>CIA</strong> confidentiality/integrity/availability; authentication vs authorization; least privilege; defence in depth; hashing (one-way; bcrypt/Argon2 + salt for passwords, not MD5/SHA alone) vs encryption (reversible; symmetric AES, asymmetric RSA/ECC, TLS hybrid) vs encoding (not security; Base64). <strong>OWASP-style:</strong> SQL injection (parameterised queries/ORM, least DB privilege), XSS stored/reflected/DOM (output encoding, CSP, <code>textContent</code>), CSRF (anti-CSRF tokens, SameSite), IDOR (object-level authorization), SSRF (validate/allowlist outbound URLs), command injection (avoid shell, use arg arrays), insecure deserialization, broken access control, security misconfiguration, vulnerable dependencies, secrets in repo. Never log secrets; secrets manager/env; leaked key → revoke/rotate immediately + purge history; input validation server-side (client-side is UX only); WAF is extra layer not fix. OAuth/JWT pitfalls (alg none, no exp check, storing tokens in localStorage XSS risk).</li>
+<li><strong>Testing [A]:</strong> unit (isolated, fast, mock dependencies), integration (modules/DB/API together), system/E2E (full flow), UAT/acceptance; black-box (behaviour) vs white-box (internals); regression, smoke, sanity, exploratory; TDD red-green-refactor; equivalence partitioning + boundary value analysis; mock/stub/fake/spy; coverage is necessary-not-sufficient; flaky tests quarantine + root cause. Performance: load vs stress vs spike vs soak; latency percentiles (p50/p95/p99) not just average; throughput; bottleneck analysis. Accessibility awareness (WCAG basics, semantic HTML, labels, keyboard, contrast).</li>
+</ul>
+<hr />
+<h2 id="9-rapid-fire-cheat-sheet">9. Rapid-Fire Cheat Sheet</h2>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>One-line answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DBMS highest-yield traps</td>
+<td><code>LEFT JOIN … WHERE right.col IS NULL</code>; WHERE vs HAVING; DENSE_RANK for ties; composite index leftmost prefix</td>
+</tr>
+<tr>
+<td>Transaction anomalies</td>
+<td>dirty read, non-repeatable read, phantom, lost update</td>
+</tr>
+<tr>
+<td>ACID</td>
+<td>Atomicity, Consistency, Isolation, Durability</td>
+</tr>
+<tr>
+<td>Normal forms</td>
+<td>1NF atomic; 2NF no partial on composite key; 3NF no transitive dependency; BCNF every determinant candidate key</td>
+</tr>
+<tr>
+<td>Hash lookup</td>
+<td>O(1) average, O(n) worst-case collisions</td>
+</tr>
+<tr>
+<td>Quicksort worst</td>
+<td>O(n²) unbalanced pivots; average O(n log n)</td>
+</tr>
+<tr>
+<td>Dijkstra</td>
+<td>non-negative weights; priority queue; O((V+E)logV)</td>
+</tr>
+<tr>
+<td>Inorder BST</td>
+<td>sorted order</td>
+</tr>
+<tr>
+<td>Virtual destructor</td>
+<td>required for deleting derived via base pointer</td>
+</tr>
+<tr>
+<td><code>BDdb</code></td>
+<td>base ctor → derived ctor → derived dtor → base dtor</td>
+</tr>
+<tr>
+<td>Overload vs override</td>
+<td>same name diff params compile-time vs same signature virtual runtime</td>
+</tr>
+<tr>
+<td>Process vs thread</td>
+<td>separate address space vs shared address space, own stack/registers</td>
+</tr>
+<tr>
+<td>Deadlock 4 conditions</td>
+<td>mutual exclusion, hold &amp; wait, no preemption, circular wait</td>
+</tr>
+<tr>
+<td>Thrashing</td>
+<td>excessive paging; reduce degree of multiprogramming/add RAM</td>
+</tr>
+<tr>
+<td>TCP vs UDP</td>
+<td>reliable ordered connection vs lightweight unreliable datagrams</td>
+</tr>
+<tr>
+<td>401 vs 403 vs 409</td>
+<td>unauthenticated vs forbidden vs state/version conflict</td>
+</tr>
+<tr>
+<td>PUT vs POST vs PATCH</td>
+<td>idempotent full replace vs create/process vs partial update</td>
+</tr>
+<tr>
+<td>HTTPS</td>
+<td>TLS confidentiality/integrity/server auth; not app authorization/SQLi fix</td>
+</tr>
+<tr>
+<td>Docker vs VM</td>
+<td>shares host kernel vs guest OS on hypervisor</td>
+</tr>
+<tr>
+<td>Git revert vs reset</td>
+<td>safe new inverse commit on shared branch vs rewrite local pointer/discard</td>
+</tr>
+<tr>
+<td>Race fix</td>
+<td>mutex/atomic/immutable state; <code>count++</code> not atomic</td>
+</tr>
+<tr>
+<td>Retry storm fix</td>
+<td>timeout + bounded retries + exponential backoff + jitter + circuit breaker</td>
+</tr>
+<tr>
+<td>Leaked secret</td>
+<td>revoke/rotate immediately, audit, purge history, secret manager + scanning</td>
+</tr>
+<tr>
+<td>Cached stale data</td>
+<td>TTL + write-through/invalidation/versioned keys</td>
+</tr>
+<tr>
+<td>Password storage</td>
+<td>salted bcrypt/Argon2 hash, never plaintext/reversible encryption/MD5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="10-applied-question-bank-45-mcqs">10. Applied Question Bank — 45 MCQs</h2>
+<h3 id="a-logic-pseudocode-q1q5">A. Logic &amp; pseudocode (Q1–Q5)</h3>
+<p><strong>TQ-01.</strong> <code>int s=0; for(int i=1;i&lt;=6;i+=2) s+=i;</code> What is <code>s</code>? A. 9 B. 12 C. 16 D. 21<br />
+<strong>Answer: A (9).</strong> i takes 1, 3, 5 (7 &gt; 6 stops) → 1+3+5=9. Trap: summing 1..6 or including 6.</p>
+<p><strong>TQ-02.</strong> <code>int x=-7; cout &lt;&lt; x/2 &lt;&lt; " " &lt;&lt; x%2;</code> in C++? A. -3 -1 B. -4 1 C. -3 1 D. -4 -1<br />
+<strong>Answer: A.</strong> C++ truncates toward zero: -7/2 = -3, remainder -1 (satisfies -3*2 + (-1) = -7). Python would give -4 1.</p>
+<p><strong>TQ-03.</strong> <code>bool ok=false; int a=5; if(ok &amp;&amp; 10/(a-5) &gt; 1) cout&lt;&lt;"X"; else cout&lt;&lt;"Y";</code> prints? A. X B. Y C. runtime error D. compile error<br />
+<strong>Answer: B.</strong> <code>&amp;&amp;</code> short-circuits; division never evaluated when ok false. With <code>&amp;</code> it would divide by zero.</p>
+<p><strong>TQ-04.</strong> <code>void f(int a, int &amp;b){a=10; b=20;} int main(){int x=1,y=2; f(x,y); cout&lt;&lt;x&lt;&lt;" "&lt;&lt;y;}</code> → ? A. 10 20 B. 1 20 C. 10 2 D. 1 2<br />
+<strong>Answer: B.</strong> <code>a</code> is a copy; <code>b</code> is a reference alias to y → y becomes 20.</p>
+<p><strong>TQ-05.</strong> How many iterations for <code>for(int i=0;i&lt;4;i++) for(int j=i;j&lt;4;j++)</code>? A. 8 B. 10 C. 16 D. 6<br />
+<strong>Answer: B (10).</strong> 4+3+2+1 = 10 = n(n+1)/2, not n²=16.</p>
+<h3 id="b-dsa-q6q14">B. DSA (Q6–Q14)</h3>
+<p><strong>TQ-06.</strong> Which operation is O(log n) worst-case on a sorted array of n? A. Linear search B. Binary search C. Insert at front D. Find maximum<br />
+<strong>Answer: B.</strong> Half interval each step. Find max is O(n); insertion front O(n) due shifting.</p>
+<p><strong>TQ-07.</strong> Best average complexity for checking whether two unsorted arrays share any element (n, m sizes)? A. O(nm) only B. Insert smaller into hash set, scan larger → O(n+m) average C. O(log n + log m) D. O(n log n) only<br />
+<strong>Answer: B.</strong> Hash set membership O(1) average; sorting both + two pointers is O(n log n + m log m), also fine but slower average than hash.</p>
+<p><strong>TQ-08.</strong> Which structure for “nearest greater element on the right” in O(n)? A. Queue B. Monotonic decreasing stack scanning right-to-left C. Max-heap D. Trie<br />
+<strong>Answer: B.</strong> Pop ≤ current, top is next greater; each index once. Heap gives global max, not nearest.</p>
+<p><strong>TQ-09.</strong> <code>unordered_map</code> lookup worst-case O(n) because: A. Hash collisions can chain/probe into one bucket B. Maps cannot store integers C. Rehashing is forbidden D. It sorts keys<br />
+<strong>Answer: A.</strong> Average O(1) assumes good hash/distribution; adversarial collisions degrade to linear.</p>
+<p><strong>TQ-10.</strong> For <code>count subarrays with sum = K</code> (positive and negative numbers), which handles it in O(n) average? A. Sliding window only B. Prefix sum + hash map of earlier prefix frequencies C. Binary search D. Sort array<br />
+<strong>Answer: B.</strong> Count <code>prefix[j] - K</code> seen before; sliding window fails with negatives; sorting destroys contiguity.</p>
+<p><strong>TQ-11.</strong> What does <code>mid = lo + (hi - lo) / 2</code> avoid compared with <code>(lo + hi) / 2</code>? A. Infinite loops B. Integer overflow when lo+hi exceeds int range C. Off-by-one D. Duplicate values<br />
+<strong>Answer: B.</strong> Safe for 64-bit/large indices. Loop progress still depends on <code>lo = mid+1</code> / <code>hi = mid-1</code>.</p>
+<p><strong>TQ-12.</strong> Level-order traversal of a binary tree uses: A. Stack B. Queue C. Min-heap D. Hash set<br />
+<strong>Answer: B.</strong> BFS queue; size snapshot per level for level lists/right view.</p>
+<p><strong>TQ-13.</strong> Dijkstra with a negative edge weight is unsafe because: A. Priority queues cannot store negatives B. A later negative edge may improve an already-finalised vertex C. Graph must be a tree D. Negative edges always form cycles<br />
+<strong>Answer: B.</strong> Use Bellman-Ford for negative edges (no negative cycle) or Johnson reweighting.</p>
+<p><strong>TQ-14.</strong> 0/1 knapsack DP with 1D array <code>dp[0..W]</code>: why iterate capacity <code>w</code> downward? A. To allow reusing the same item unlimited times B. To ensure each item is used at most once by reading previous-iteration states C. To sort weights D. Downward iteration reduces time to O(W)<br />
+<strong>Answer: B.</strong> Upward iteration would read updated <code>dp[w-wt]</code> from same item → unbounded knapsack. Downward keeps 0/1.</p>
+<h3 id="c-dbms-sql-q15q23">C. DBMS &amp; SQL (Q15–Q23)</h3>
+<p><strong>TQ-15.</strong> <code>users(id,name)</code>, <code>orders(id,user_id,total)</code>. Return all users including those with zero orders; for users with orders show each order row, with NULLs otherwise. Correct join? A. <code>users INNER JOIN orders</code> B. <code>users LEFT JOIN orders ON users.id=orders.user_id</code> C. <code>orders LEFT JOIN users</code> D. <code>users CROSS JOIN orders</code><br />
+<strong>Answer: B.</strong> Left table users preserved.</p>
+<p><strong>TQ-16.</strong> To list users with NO orders using the schema above: A. <code>users LEFT JOIN orders ON users.id=orders.user_id WHERE orders.id IS NULL</code> B. <code>users INNER JOIN orders … WHERE orders.total=0</code> C. <code>orders RIGHT JOIN users … WHERE users.id IS NULL</code> D. <code>SELECT COUNT(*) FROM orders</code><br />
+<strong>Answer: A.</strong> Anti-join pattern; B finds zero-total orders not missing orders; C would test orders.id null not users without orders.</p>
+<p><strong>TQ-17.</strong> <code>SELECT dept_id, AVG(salary) FROM emp GROUP BY dept_id HAVING AVG(salary) &gt; 50000;</code> Why HAVING not WHERE? A. WHERE cannot filter rows B. HAVING filters groups after aggregation; AVG is not available row-wise in WHERE C. HAVING runs before GROUP BY D. WHERE is slower<br />
+<strong>Answer: B.</strong> Row filters go in WHERE before grouping; group aggregate conditions in HAVING.</p>
+<p><strong>TQ-18.</strong> Salaries: 100, 100, 80, 60. Which returns 80 for “second highest distinct”? A. <code>ORDER BY salary DESC LIMIT 1 OFFSET 1</code> B. <code>DENSE_RANK() OVER (ORDER BY salary DESC)=2</code> C. <code>RANK() OVER (ORDER BY salary DESC)=2</code> D. <code>ORDER BY salary ASC LIMIT 1</code><br />
+<strong>Answer: B.</strong> 100→dense rank 1, 80→2. A returns 100 (duplicate row at offset 1); C gives 100→1, 80→3 so no row =2; D returns 60.</p>
+<p><strong>TQ-19.</strong> Index <code>(dept_id, salary)</code>. Which predicate can seek efficiently using the index? A. <code>WHERE salary &gt; 50000</code> only B. <code>WHERE dept_id = 3 AND salary &gt; 50000</code> C. <code>WHERE LOWER(dept_id) = '3'</code> D. <code>ORDER BY salary</code> alone<br />
+<strong>Answer: B.</strong> Equality on leading column then range on second; B-trees ordered by dept_id first, then salary. Functions on column/only trailing column don’t get leftmost seek.</p>
+<p><strong>TQ-20.</strong> A table <code>EMP(emp_id PK, dept_id, dept_name)</code> where dept_name depends only on dept_id (not on emp_id). Which normal form is violated? A. 1NF B. 2NF C. 3NF D. None<br />
+<strong>Answer: C.</strong> Transitive dependency emp_id → dept_id → dept_name; store dept_name in a separate DEPT table. (Assuming atomic values and single-column PK, 1NF/2NF hold.)</p>
+<p><strong>TQ-21.</strong> Which isolation anomaly is “a transaction re-runs the same range query and sees new rows inserted by another committed transaction”? A. Dirty read B. Non-repeatable read C. Phantom read D. Lost update<br />
+<strong>Answer: C.</strong> Phantom = new rows in a range; non-repeatable = same row’s value changes; dirty = uncommitted data; lost update = overwritten concurrent write.</p>
+<p><strong>TQ-22.</strong> A table has 5 indexes. A bulk <code>INSERT</code> of 1 million rows becomes slower than expected. Most likely reason? A. Indexes must be updated for every inserted row; extra structures cost write time/storage B. Indexes disable transactions C. Primary keys stop working D. SELECT queries run first<br />
+<strong>Answer: A.</strong> Indexes speed reads but tax writes. Bulk-load tactics: drop/rebuild or minimal indexes where appropriate.</p>
+<p><strong>TQ-23.</strong> A page of 50 posts triggers 1 query for posts + 50 queries for authors. What is this and the best fix? A. Deadlock; add retries B. N+1 query problem; fetch authors via JOIN or batched <code>IN</code>/eager loading C. Normalization; split tables more D. Cache stampede; raise TTL<br />
+<strong>Answer: B.</strong> N+1. Eager load/JOIN or batch. (COUNT question: 51 total queries.)</p>
+<h3 id="d-oop-c-q24q29">D. OOP &amp; C++ (Q24–Q29)</h3>
+<p><strong>TQ-24.</strong> <code>struct A{A(){cout&lt;&lt;"A";} ~A(){cout&lt;&lt;"a";}}; struct B:A{B(){cout&lt;&lt;"B";} ~B(){cout&lt;&lt;"b";}}; int main(){B x;}</code> prints? A. ABba B. ABab C. BAba D. ABab reversed<br />
+<strong>Answer: A.</strong> Base ctor A → derived ctor B → derived dtor b → base dtor a.</p>
+<p><strong>TQ-25.</strong> With <code>struct A{virtual void f(){cout&lt;&lt;"A";}}; struct B:A{void f() override{cout&lt;&lt;"B";}};</code> what does <code>A* p=new B(); p-&gt;f();</code> print? A. A B. B C. AB D. compile error<br />
+<strong>Answer: B.</strong> Virtual dispatch through vtable uses most-derived override.</p>
+<p><strong>TQ-26.</strong> Which declaration makes <code>delete basePtr</code> properly call derived destructor? A. <code>virtual ~Base();</code> B. <code>~Base() = 0;</code> only C. <code>static ~Base();</code> D. Nothing needed<br />
+<strong>Answer: A.</strong> Virtual destructor ensures derived then base destruction. Pure virtual destructor still needs a definition and doesn’t replace virtual destructor semantics.</p>
+<p><strong>TQ-27.</strong> A class has <code>virtual void draw()=0;</code> and no other pure virtuals. Which is true? A. It can be instantiated if no object is created with <code>new</code> B. It is abstract; derived must implement draw() to be instantiated C. It cannot have constructors D. Derived classes cannot add data members<br />
+<strong>Answer: B.</strong> Abstract classes can have constructors/data/implemented methods; cannot instantiate directly.</p>
+<p><strong>TQ-28.</strong> <code>int add(int,int)</code> and <code>double add(double,double)</code> in one class is: A. Overriding B. Overloading resolved at compile time C. Runtime polymorphism D. Invalid duplicate definition<br />
+<strong>Answer: B.</strong> Same name, different parameter list → overload; return type alone would be invalid.</p>
+<p><strong>TQ-29.</strong> <code>struct Base{ void show(){cout&lt;&lt;"B";} }; struct D:Base{ void show(){cout&lt;&lt;"D";} }; Base* p=new D(); p-&gt;show();</code> prints: A. B B. D C. BD D. runtime error<br />
+<strong>Answer: A.</strong> Non-virtual → static type Base decides. Add <code>virtual</code> in Base (and <code>override</code> in D) to print D.</p>
+<h3 id="e-operating-systems-q30q34">E. Operating Systems (Q30–Q34)</h3>
+<p><strong>TQ-30.</strong> Which is shared by threads of the same process? A. Stack and registers B. Heap, global data, open files, code C. Page table only per-thread D. PID and process ID<br />
+<strong>Answer: B.</strong> Threads share address space (code/data/heap) and resources; each has own stack, registers, PC, thread ID. Processes don’t share address space by default.</p>
+<p><strong>TQ-31.</strong> Which schedule can cause the convoy effect and is non-preemptive? A. Round Robin B. FCFS C. SRTN D. Multilevel feedback<br />
+<strong>Answer: B.</strong> One long CPU-bound job delays many short jobs (FCFS). Round Robin is preemptive time-sliced.</p>
+<p><strong>TQ-32.</strong> A process spends most time paging because it has too few frames while too many processes are resident. This is: A. Fragmentation B. Thrashing C. Deadlock D. Starvation<br />
+<strong>Answer: B.</strong> Thrashing: high page-fault rate, low CPU utilisation; fix by reducing multiprogramming/adding memory/working-set tuning.</p>
+<p><strong>TQ-33.</strong> Which is NOT one of the four necessary conditions for deadlock? A. Mutual exclusion B. Hold and wait C. Preemption D. Circular wait<br />
+<strong>Answer: C.</strong> The condition is <strong>no preemption</strong>; breaking any one condition prevents deadlock. Consistent lock ordering breaks circular wait.</p>
+<p><strong>TQ-34.</strong> Two threads do <code>balance = balance + 10</code> and <code>balance = balance - 10</code> concurrently without locks; final balance can be wrong. This is: A. Race condition/lost update B. Deadlock C. Thrashing D. Fragmentation<br />
+<strong>Answer: A.</strong> Read-modify-write interleaving loses updates; use mutex/atomic transaction.</p>
+<h3 id="f-networks-apis-q35tq-39">F. Networks &amp; APIs (Q35–TQ-39)</h3>
+<p><strong>TQ-35.</strong> Which pair is correct? A. DNS: IP→MAC; ARP: name→IP B. DNS: name→IP; ARP: IP→MAC on local link C. Both resolve domain names D. DNS uses only TCP; ARP uses HTTP<br />
+<strong>Answer: B.</strong> DNS resolves hostnames to IPs (UDP 53 mostly; TCP for large/zone transfers), ARP finds MAC for local IP.</p>
+<p><strong>TQ-36.</strong> A client retries <code>POST /payments</code> after a timeout and gets double-charged. Best API-level fix? A. Switch to GET B. Client-generated <code>Idempotency-Key</code> per payment attempt, stored server-side with unique constraint and cached result C. Increase client timeout only D. Return 200 before charging<br />
+<strong>Answer: B.</strong> Makes retries safe for non-idempotent creation; server returns original outcome.</p>
+<p><strong>TQ-37.</strong> Browser at <code>https://app.example.com</code> fetches <code>https://api.other.com</code>; response blocked by CORS. Why? A. HTTPS expired B. Browser same-origin policy; API must allow the origin via CORS headers/preflight (or proxy same-origin) C. API only accepts POST D. Wrong DNS<br />
+<strong>Answer: B.</strong> CORS is browser-enforced; server config <code>Access-Control-Allow-Origin/Methods/Headers</code> + OPTIONS handling. Postman doesn’t enforce it.</p>
+<p><strong>TQ-38.</strong> Which HTTP method is safest to retry automatically after a network timeout on the same resource? A. POST without key B. PUT with same full representation C. PATCH incrementing a counter D. None<br />
+<strong>Answer: B.</strong> PUT is idempotent: repeating replaces with same state. GET/DELETE also idempotent; POST creates duplicates; non-idempotent PATCH may compound.</p>
+<p><strong>TQ-39.</strong> An API returns 403 while user is logged in; returns 401 when token expired. Which is correct? A. 401 authn failed/missing; 403 authenticated but not authorized B. 401 forbidden; 403 unauthenticated C. Both mean not found D. 403 only for server crash<br />
+<strong>Answer: A.</strong> 401 = who are you?; 403 = I know you, you lack permission.</p>
+<h3 id="g-se-git-devops-cloud-security-q40q45">G. SE, Git, DevOps, Cloud &amp; Security (Q40–Q45)</h3>
+<p><strong>TQ-40.</strong> A teammate rebased a shared <code>develop</code> branch and force-pushed; others had pulled it. What problem? A. History rewritten, commit hashes changed → divergent branches/conflicts/lost work B. Docker images invalid C. Database deadlocks D. Only commit messages lost<br />
+<strong>Answer: A.</strong> Rebase rewrites commits; don’t rewrite shared public history. Use merge on shared branches; rebase private feature branches only.</p>
+<p><strong>TQ-41.</strong> A production secret key was committed 3 days ago, then deleted in a new commit. Best action? A. Rename variable; history is clean enough B. Revoke/rotate key now, audit usage, purge from history, move to secret manager, add scanning C. Make PR private D. Change Git author<br />
+<strong>Answer: B.</strong> Deleted file remains in Git history/clones; rotation is the only reliable containment.</p>
+<p><strong>TQ-42.</strong> CI pipeline: build 3m, tests 18m, deploy 2m. What is the best first improvement? A. Skip tests on Fridays B. Profile tests; parallelise/shard, cache deps, run impacted tests on PRs + full nightly; keep gates C. Remove alerts D. Add more manual approvals<br />
+<strong>Answer: B.</strong> Test stage is 78% of duration; attack bottleneck without removing quality gates.</p>
+<p><strong>TQ-43.</strong> A Docker container differs from a VM mainly because: A. Containers share host OS kernel and package app+dependencies; VMs run guest OS on hypervisor B. Containers don’t isolate processes C. VMs can’t run Linux D. Containers need no image<br />
+<strong>Answer: A.</strong> Containers = OS-level isolation via namespaces/cgroups; lighter/faster; weaker isolation boundary than VM.</p>
+<p><strong>TQ-44.</strong> Which SQL-injection mitigation is correct? A. Client-side JavaScript validation only B. Parameterised queries/prepared statements, allowlist validation and least-privilege DB user C. Hide error messages only D. Use HTTPS only<br />
+<strong>Answer: B.</strong> Parameters separate code from data; validation and least privilege reduce impact. WAF/error hiding are not fixes.</p>
+<p><strong>TQ-45.</strong> A service calls a flaky downstream API. Which design best prevents cascading retry storms? A. Retry immediately in an infinite loop B. Timeouts + bounded retries with exponential backoff and jitter + circuit breaker C. Remove all logging D. Double the thread pool on every failure<br />
+<strong>Answer: B.</strong> Backoff/jitter reduce synchronized load; timeouts free resources; circuit breaker fails fast; combine with idempotency and fallbacks.</p>
+<p><em>End of Technical Deep Notes.</em></p>
+<div class="footer"><span>Exceller 2027 Deep Notes · independent study compilation</span><span>No official or leaked questions · verify with your college/Superset instructions</span></div>
+</div></body></html>

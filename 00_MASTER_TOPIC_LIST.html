@@ -1,0 +1,1364 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Capgemini Exceller 2027 — Master Topic List &amp; Evidence Tracker</title><style>
+:root{--ink:#102033;--muted:#5e6c80;--teal:#0c7f71;--amber:#b56810;--line:#ddd6c8;--paper:#fbf9f4;--soft:#f3efe5;--coral:#b23b36;--violet:#4f3fa4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:#1b2636;font:15.5px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.page{max-width:980px;margin:0 auto;padding:34px 44px 80px;background:#fffdf9;box-shadow:0 8px 40px rgba(15,25,40,.08);min-height:100vh}
+.cover{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:22px}
+.cover .eyebrow{font:700 10.5px/1.4 Consolas,monospace;letter-spacing:.13em;color:var(--teal);text-transform:uppercase}
+.cover h1{font-size:31px;line-height:1.15;letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+.cover .meta{font:12px/1.5 Consolas,monospace;color:var(--muted)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.22;letter-spacing:-.02em}
+h2{font-size:23px;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 8px}
+h4{font-size:15.5px;margin:18px 0 6px}
+p{margin:8px 0}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid #b9e2db}
+strong{color:#0c1727}
+ul,ol{padding-left:1.35em;margin:8px 0}
+li{margin:4px 0}
+code{font:12.5px/1.5 Consolas,"Cascadia Code",monospace;background:#f1ede4;padding:1.5px 4px;border-radius:4px;color:#24364b}
+pre{background:#0d1a2b;color:#dbe7f4;padding:13px 15px;border-radius:9px;overflow-x:auto;font:12px/1.6 Consolas,"Cascadia Code",monospace;page-break-inside:avoid}
+pre code{background:none;color:inherit;padding:0;font:inherit}
+blockquote{margin:14px 0;padding:11px 15px;background:#eef9f6;border-left:4px solid var(--teal);border-radius:0 8px 8px 0;color:#17443e;font-size:14px}
+blockquote p{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:13px;line-height:1.5;page-break-inside:auto}
+thead{background:#102033;color:#fff}
+th{text-align:left;padding:8px 9px;font-weight:650;font-size:11.5px;letter-spacing:.02em;vertical-align:bottom}
+td{padding:8px 9px;border-bottom:1px solid #e8e2d7;vertical-align:top}
+tbody tr:nth-child(even){background:#fbf8f1}
+tr{page-break-inside:avoid}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.toc{background:#f5f1e8;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:18px 0 26px;font-size:13px}
+.toc .toc-title{font:700 10px/1.4 Consolas,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+.toc ul{margin:0;padding-left:16px}
+.toc .toc{border:0;background:transparent;padding:0;margin:0}
+.toc>ul{padding-left:0;list-style:none;padding-left:0}
+.toc li{margin:2px 0}
+.toc a{border:0;color:#163a55}
+.footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nav a{font:600 12px/1.2 "Segoe UI",sans-serif;border:1px solid var(--line);background:#fff;padding:7px 11px;border-radius:999px;color:var(--ink);text-decoration:none}
+.nav a:hover{border-color:var(--teal);color:var(--teal)}
+.nav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.index-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.idx-card{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f2;text-decoration:none;color:inherit}
+.idx-card:hover{border-color:var(--teal);background:#f3fbf9}
+.idx-card h3{margin:0 0 5px;font-size:17px}
+.idx-card p{margin:0;font-size:13px;color:var(--muted)}
+.idx-card .tag{font:700 9.5px/1 Consolas,monospace;letter-spacing:.1em;color:var(--teal);text-transform:uppercase;display:block;margin-bottom:6px}
+@media(max-width:760px){.page{padding:20px 16px 50px}.index-grid{grid-template-columns:1fr}.cover h1{font-size:25px}table{font-size:11.5px}th,td{padding:6px}}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .page{max-width:none;box-shadow:none;padding:0;background:#fff}
+  .nav,.no-print{display:none!important}
+  .toc{page-break-after:always;background:#fff}
+  h2{page-break-after:avoid;margin-top:20px}
+  h3{page-break-after:avoid}
+  pre,blockquote,table{page-break-inside:avoid}
+  a{color:#164b6b;border:0}
+  .cover h1{font-size:22pt}
+}
+</style></head><body><div class="page">
+<div class="nav no-print"><a href="index.html">Index</a><a href="00_MASTER_TOPIC_LIST.html" class="active">Master Topic List & Evidence Tracker</a><a href="01_AI_Literacy_Deep_Notes.html">AI Literacy</a><a href="02_Technical_Deep_Notes.html">Technical MCQs</a><a href="03_Coding_Deep_Notes.html">Coding Rounds</a></div>
+<header class="cover"><div class="eyebrow">Capgemini Exceller 2027 · Deep Notes Pack · Separate from the Prep Lab website</div><h1>Capgemini Exceller 2027 — Master Topic List &amp; Evidence Tracker</h1><div class="meta">Compiled 20 Dec 2026 · candidate-reported tags [R]/[A]/[S] · not an official Capgemini document</div></header>
+<div class="toc"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#1-ai-literacy-20-mcqs-core-oa-ai-answers-in-interviews">1. AI Literacy — 20 MCQs (core OA) + AI answers in interviews</a></li>
+<li><a href="#2-technical-mcqs-20-mcqs-core-oa-technical-interviews">2. Technical MCQs — 20 MCQs (core OA) + technical interviews</a></li>
+<li><a href="#3-coding-rounds-debugging-ai-assisted-coding-dsa-prompt-writing-project-build">3. Coding rounds — debugging, AI-assisted coding, DSA, prompt writing, project build</a></li>
+<li><a href="#4-study-sequence-how-to-use-these-documents">4. Study sequence (how to use these documents)</a></li>
+</ul>
+</div>
+</div>
+
+<p><strong>Separate deep-notes pack</strong> · compiled 20 Dec 2026 · not part of the earlier website.</p>
+<blockquote>
+<p><strong>Evidence key</strong>
+- <strong>[R] Reported in 2026 drives</strong> — explicitly recalled by candidates (or in the attached brief) for the 2027-batch drives held Sep–Dec 2026.
+- <strong>[A] Adjacent / fair game</strong> — not specifically recalled by candidates, but standard for this syllabus and plausible as applied MCQs or follow-ups. <strong>This is where most “they didn’t mention it” surprises come from.</strong>
+- <strong>[S] Stretch / edge</strong> — lower probability for a fresher MCQ round; know the one-line idea if you have time, don’t deep-dive before P0/P1 is solid.</p>
+<p><strong>Priority key:</strong> <strong>P0</strong> = must know cold · <strong>P1</strong> = high-yield, know with examples · <strong>P2</strong> = awareness / if time.
+<strong>Note:</strong> no official syllabus or cutoff is public. [R] means candidate-reported frequency, not an official guarantee. A topic marked [A] can still appear; a topic marked [R] can be absent from your slot.</p>
+</blockquote>
+<hr />
+<h2 id="1-ai-literacy-20-mcqs-core-oa-ai-answers-in-interviews">1. AI Literacy — 20 MCQs (core OA) + AI answers in interviews</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Topic / subtopic</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Deep notes section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A01</td>
+<td>AI vs ML vs DL vs Generative AI; supervised / unsupervised / reinforcement learning; classification vs generation</td>
+<td>[A]</td>
+<td>P0</td>
+<td><code>01_AI_Literacy_Deep_Notes.md</code> §2</td>
+</tr>
+<tr>
+<td>A02</td>
+<td>Foundation models; base vs instruction-tuned/chat; pretraining vs fine-tuning vs prompting</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>A03</td>
+<td>LLM mechanics: next-token prediction, tokens/subwords, context window, sampling (temperature, top-p/top-k), seeds, non-determinism</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>A04</td>
+<td>Embeddings, semantic similarity, vector databases, cosine similarity, hybrid search</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§2, §4</td>
+</tr>
+<tr>
+<td>A05</td>
+<td>Hallucination: types, causes, warning signs, mitigation ladder</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§2, §5</td>
+</tr>
+<tr>
+<td>A06</td>
+<td>Model limits: knowledge cutoff, arithmetic/counting, memory, causal reasoning, long-horizon drift, confidence ≠ correctness</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>A07</td>
+<td>Evaluation basics: precision, recall, F1, accuracy vs class imbalance, confusion matrix, overfitting/underfitting, train/val/test, data leakage</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§2, §6</td>
+</tr>
+<tr>
+<td>A08</td>
+<td>Multimodal models (text/image/audio/code) — what “multimodal” means</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>A09</td>
+<td>Prompt anatomy: role, context, task, constraints, examples, output schema, delimiters</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>A10</td>
+<td>Zero-shot, one-shot, few-shot, system/user/assistant messages, prompt chaining</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>A11</td>
+<td>Structured output (JSON/CSV/SQL), schema/format constraints, parsing/validation, “output only code”</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>A12</td>
+<td>Prompt iteration and debugging: isolate failing case, expected vs actual, minimal fix; self-critique limits</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>A13</td>
+<td>Token budgeting (≈2,000-token AI-coding round), concise prompts, avoiding chit-chat/context stuffing</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3 + Coding §3</td>
+</tr>
+<tr>
+<td>A14</td>
+<td>Prompt security: direct vs indirect prompt injection, data exfiltration, over-privileged tools</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§3, §5</td>
+</tr>
+<tr>
+<td>A15</td>
+<td>RAG: ingest → chunk → embed → index → retrieve → rerank → generate with citations</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A16</td>
+<td>Chunking trade-offs, overlap, metadata filters, top-k, hybrid (keyword+vector) search, reranking</td>
+<td>[A]/[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A17</td>
+<td>RAG failure modes: stale index, missing ingestion, irrelevant chunks, ignored context, conflicting sources, wrong citations, context overflow</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A18</td>
+<td>RAG evaluation: retrieval recall@k, hit-rate, MRR, faithfulness/groundedness, answer relevance, golden set</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§4, §6</td>
+</tr>
+<tr>
+<td>A19</td>
+<td>RAG vs fine-tuning vs prompting vs long context vs tools: decision rules</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A20</td>
+<td>AI agents: plan → tool call/act → observe → refine; tool use/function calling; memory; stopping conditions; guardrails</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A21</td>
+<td>Workflows vs agents; multi-step pipelines; human-in-the-loop checkpoints; agent failure loops, retries, idempotency, cost/step budgets</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A22</td>
+<td>MCP (Model Context Protocol) — what problem it solves (tool/data integration standard)</td>
+<td>[R]*</td>
+<td>P2</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>A23</td>
+<td>Agentic AI risks: indirect injection, excessive agency, destructive actions, data exfiltration</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§4, §5</td>
+</tr>
+<tr>
+<td>A24</td>
+<td>Privacy/PII: public LLM leakage, API keys, retention/training terms, redaction, approved enterprise tools</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>A25</td>
+<td>Bias &amp; fairness: historical data bias, proxy features, sample bias, evaluation per group, fairness metrics awareness</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>A26</td>
+<td>Responsible AI practices: transparency/disclosure, accountability, human review, consent, copyright/licensing of AI output</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>A27</td>
+<td>AI code risks: hallucinated APIs/packages, slopsquatting/typosquatting, vulnerable defaults, missing auth, secrets, licence/provenance</td>
+<td>[A]/[R]</td>
+<td>P0</td>
+<td>§5, §7</td>
+</tr>
+<tr>
+<td>A28</td>
+<td>Evaluation &amp; monitoring: representative golden sets, edge/adversarial cases, regression tests, LLM-as-judge limits, drift, feedback loops, red teaming</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>A29</td>
+<td>AI-assisted coding: how to direct/review an assistant, prompt patterns, token discipline, explain every line</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§7 + Coding §3</td>
+</tr>
+<tr>
+<td>A30</td>
+<td>AI-generated tests: mocking the unit under test, tautological assertions, <code>any</code>, weak coverage</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A31</td>
+<td>Automated UI testing: Selenium/Playwright/Cypress, TypeScript test frameworks, stable selectors, explicit waits vs sleeps, cross-browser flakiness</td>
+<td>[R]</td>
+<td>P1</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A32</td>
+<td>Test types: unit/integration/E2E, black/white box, regression, smoke, sanity, performance/load, accessibility awareness</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A33</td>
+<td>API testing: status codes, JSON schema, auth, idempotency, error/edge cases, Postman/Newman basics</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A34</td>
+<td>CI test hygiene: flaky test quarantine, parallelisation, coverage vs mutation, test pyramids</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A35</td>
+<td>AI for productivity: summarisation, extraction, classification, translation, brainstorming, code explanation, document drafts — task fit</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§2, §3</td>
+</tr>
+<tr>
+<td>A36</td>
+<td>AI coding tool landscape awareness: Copilot/inline completion, chat assistants, agentic IDE agents, CLIs, code review bots</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>A37</td>
+<td>Retrieval vs model memory; tool use for math/time/search; function/tool schema basics</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§2, §4</td>
+</tr>
+<tr>
+<td>A38</td>
+<td>Data flywheel / feedback data / annotation quality awareness</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>A39</td>
+<td>Model selection trade-offs: capability vs latency vs cost vs privacy vs context</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>A40</td>
+<td>“AI literacy” vs ML engineering: you are not expected to train models; you are expected to use/judge them safely</td>
+<td>—</td>
+<td>P0</td>
+<td>§1</td>
+</tr>
+</tbody>
+</table>
+<p>* MCP was asked in one 11 LPA interview (candidate project used MCP), not in the MCQ round.</p>
+<p><strong>AI Literacy question bank in this pack:</strong> 40 fresh applied MCQs in <code>01_AI_Literacy_Deep_Notes.md</code> §9 (answers + explanations) — includes 12 questions on [A] topics not recalled by candidates.</p>
+<hr />
+<h2 id="2-technical-mcqs-20-mcqs-core-oa-technical-interviews">2. Technical MCQs — 20 MCQs (core OA) + technical interviews</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Topic / subtopic</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Deep notes section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T01</td>
+<td>Pseudocode tracing, loops, nested loops, break/continue, short-circuit AND/OR evaluation, post/pre-increment</td>
+<td>[R]</td>
+<td>P0</td>
+<td><code>02_Technical_Deep_Notes.md</code> §2</td>
+</tr>
+<tr>
+<td>T02</td>
+<td>Integer division, modulo with negatives, overflow, fixed-width integers, float precision, type casting</td>
+<td>[A]</td>
+<td>P0</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>T03</td>
+<td>Pass-by-value vs reference, recursion/call stack/base cases, static vs dynamic binding</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§2, §5</td>
+</tr>
+<tr>
+<td>T04</td>
+<td>Bitwise basics: AND/OR/XOR, shifts, power-of-two check, swap/xor trick awareness</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§2</td>
+</tr>
+<tr>
+<td>T05</td>
+<td>Complexity: Big-O/Θ/Ω, common recurrences, amortised analysis, time vs space trade-offs, input constraints to algorithm</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T06</td>
+<td>Arrays &amp; strings: traversal, two pointers, sliding window, prefix/suffix sums/products, rotation, binary search on answer</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T07</td>
+<td>Hashing: map/set, collisions, average vs worst case, counting, dedup, grouping, custom hash awareness</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T08</td>
+<td>Stacks/queues/deques/monotonic stack, heaps/priority queues, top-K</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T09</td>
+<td>Linked lists: singly/doubly, cycle detection, reversal, merge, fast/slow pointers, dummy node</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T10</td>
+<td>Binary search: sorted/rotated, first/last occurrence, lower/upper bound, overflow-safe mid, duplicates</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T11</td>
+<td>Sorting: bubble/selection/insertion/merge/quick/heap/counting/radix; stability, in-place, adaptive, worst cases</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T12</td>
+<td>Trees: terminology, traversals (pre/in/post/level), BST, height/balance, heap vs BST, tries awareness</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T13</td>
+<td>Graphs: representations, BFS, DFS, topological sort, cycle detection, connected components, Dijkstra, MST awareness</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T14</td>
+<td>Greedy, divide &amp; conquer, backtracking, DP (memo/tabulation, 1D/2D, knapsack/LCS/LIS awareness)</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>T15</td>
+<td>Relational model, keys (PK/FK/unique/candidate), constraints, ER basics, NULL semantics</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T16</td>
+<td>Normalization 1NF/2NF/3NF/BCNF, functional dependency, transitive/partial dependency, denormalization</td>
+<td>[A]/[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T17</td>
+<td>SQL: SELECT/WHERE/ORDER/LIMIT, joins (inner/left/right/full/cross/self), GROUP BY/HAVING, DISTINCT, aggregates</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T18</td>
+<td>Subqueries vs joins vs CTEs; correlated subqueries; EXISTS vs IN vs NULL traps; UNION vs UNION ALL</td>
+<td>[A]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T19</td>
+<td>Window functions: ROW_NUMBER/RANK/DENSE_RANK, OVER/PARTITION BY, running totals, nth highest</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T20</td>
+<td>Indexing: clustered/nonclustered, B+ tree, composite index leftmost prefix, covering, selectivity, write cost, EXPLAIN/query optimization</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T21</td>
+<td>Transactions &amp; ACID, isolation levels, anomalies (dirty/non-repeatable/phantom/lost update), locking/deadlock awareness</td>
+<td>[A]/[R]</td>
+<td>P0</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T22</td>
+<td>Views, stored procedures, triggers awareness; DELETE vs TRUNCATE vs DROP; DDL/DML/TCL</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T23</td>
+<td>NoSQL types, SQL vs NoSQL choice, replication/sharding/CAP awareness, N+1 query problem</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§4</td>
+</tr>
+<tr>
+<td>T24</td>
+<td>OOP pillars with examples: encapsulation, abstraction, inheritance, polymorphism</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>T25</td>
+<td>C++/Java: classes, constructors/destructors, constructor/destructor order, <code>virtual</code>, pure virtual/abstract, virtual destructor, vtable</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>T26</td>
+<td>Overloading vs overriding, static vs dynamic binding, access specifiers, <code>final</code>/<code>sealed</code>, <code>this</code>/<code>super</code>, static members</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>T27</td>
+<td>Copy vs reference, shallow vs deep copy, default copy ctor, rule of three/five awareness, smart pointers, RAII</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>T28</td>
+<td>Abstract class vs interface, multiple inheritance, diamond problem/virtual inheritance awareness, composition vs inheritance, SOLID awareness</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§5</td>
+</tr>
+<tr>
+<td>T29</td>
+<td>Operating system: process vs thread, context switch, scheduling (FCFS/SJF/RR), IPC, system calls, user vs kernel mode, interrupts</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>T30</td>
+<td>Concurrency: race condition, mutex/semaphore/monitor, deadlock 4 conditions, prevention (lock order, timeout), starvation/livelock awareness</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>T31</td>
+<td>Memory: virtual memory, paging, segmentation, page fault, thrashing, fragmentation, stack vs heap, memory leak</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>T32</td>
+<td>Filesystems/inode basics, caching/locality, process states, zombie/orphan awareness</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>T33</td>
+<td>Networks: OSI/TCP-IP layers, devices, protocols &amp; ports, TCP vs UDP, 3-way handshake, flow/congestion control awareness</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>T34</td>
+<td>IP/addressing: IPv4/IPv6, public/private, NAT, subnetting/CIDR basics, ARP, DNS resolution, DHCP, ICMP/ping/traceroute</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>T35</td>
+<td>Application layer: HTTP methods, idempotency/safety, status codes, headers, cookies/sessions, JWT/OAuth awareness, CORS, HTTPS/TLS, HTTP/1.1 vs 2 vs 3, WebSocket</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>T36</td>
+<td>REST API design: resources, versioning, pagination, rate limiting, retries/backoff, idempotency keys, API gateway/load balancer/reverse proxy/CDN</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§7</td>
+</tr>
+<tr>
+<td>T37</td>
+<td>Software engineering: SDLC, Agile/Scrum/Kanban, requirements, estimation, code review, tech debt</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T38</td>
+<td>Git: repo/commit/branch/merge/rebase/cherry-pick/stash/tags, revert vs reset, remote vs local, conflict resolution, PR workflow</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T39</td>
+<td>CI/CD: pipeline stages, build/test/deploy, parallelisation/caching, blue-green/canary/feature flags, rollback</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T40</td>
+<td>Testing: unit/integration/system/E2E/UAT, black/white box, regression/smoke/sanity, TDD, mocking, boundary/equivalence</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T41</td>
+<td>Docker vs VM, image/container/registry, Dockerfile basics, orchestration/Kubernetes awareness</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T42</td>
+<td>Cloud: IaaS/PaaS/SaaS/FaaS, regions/AZs, auto-scaling, load balancers, serverless, managed DBs, shared responsibility</td>
+<td>[R]/[A]</td>
+<td>P1</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T43</td>
+<td>Security: CIA triad, authentication vs authorization, hashing vs encryption vs encoding, salting, OWASP Top 10 (SQLi, XSS, CSRF, IDOR, SSRF, command injection), secrets management</td>
+<td>[R]/[A]</td>
+<td>P0</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T44</td>
+<td>Observability &amp; resilience: structured logs, metrics, traces, SLI/SLO awareness, timeout, retry+jitter, circuit breaker, bulkhead, rate limit</td>
+<td>[A]/[R]</td>
+<td>P1</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T45</td>
+<td>Architecture awareness: monolith vs microservices, caching strategies/TTL/invalidation, message queues/async, REST vs GraphQL vs gRPC awareness, CAP</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§8</td>
+</tr>
+<tr>
+<td>T46</td>
+<td>Modern data/AI engineering awareness: data pipeline, ETL vs ELT, data lake vs warehouse, feature store, API keys vs tokens, AI-assisted dev</td>
+<td>[A]</td>
+<td>P2</td>
+<td>§8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Technical question bank in this pack:</strong> 45 fresh applied MCQs in <code>02_Technical_Deep_Notes.md</code> §10 — includes algorithmic traces, SQL, OOP code output, OS/CN, Git/DevOps/security.</p>
+<hr />
+<h2 id="3-coding-rounds-debugging-ai-assisted-coding-dsa-prompt-writing-project-build">3. Coding rounds — debugging, AI-assisted coding, DSA, prompt writing, project build</h2>
+<h3 id="31-round-map">3.1 Round map</h3>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Format</th>
+<th>Expected skills</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Deep notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C01</td>
+<td>Debugging (20–25 min, 1 task)</td>
+<td>Read code, reproduce sample, localise bug, minimal fix, edge tests</td>
+<td>[R]</td>
+<td>P0</td>
+<td><code>03_Coding_Deep_Notes.md</code> §2</td>
+</tr>
+<tr>
+<td>C02</td>
+<td>AI-assisted coding (≈45 min, ≈2,000 tokens)</td>
+<td>Understand → choose approach → prompt spec → inspect → test → fix</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§3</td>
+</tr>
+<tr>
+<td>C03</td>
+<td>DSA coding (25 min, higher packages)</td>
+<td>Medium arrays/hash/graph/grid/greedy, function format, whitespace</td>
+<td>[R]</td>
+<td>P0 (13–16 LPA)</td>
+<td>§4, §6</td>
+</tr>
+<tr>
+<td>C04</td>
+<td>Prompt engineering section</td>
+<td>Write prompt for logs/data/business scenario with strict output format</td>
+<td>[R]</td>
+<td>P0 (13–16 LPA)</td>
+<td>§4.4</td>
+</tr>
+<tr>
+<td>C05</td>
+<td>AI-assisted repo debugging</td>
+<td>Full-stack bug in React/Node/Django/Flask/Spring; inspect, trace, test</td>
+<td>[R]</td>
+<td>P0 (13–16 LPA)</td>
+<td>§4.5</td>
+</tr>
+<tr>
+<td>C06</td>
+<td>AI-assisted feature development</td>
+<td>Extend existing app end-to-end under time limit</td>
+<td>[R]</td>
+<td>P0 (13–16 LPA)</td>
+<td>§4.6</td>
+</tr>
+<tr>
+<td>C07</td>
+<td>Live technical interview coding</td>
+<td>Arrays/strings, BFS/DFS, SQL, explain code, complexity</td>
+<td>[R]</td>
+<td>P0</td>
+<td>§6</td>
+</tr>
+<tr>
+<td>C08</td>
+<td>Output/input format discipline</td>
+<td>stdin/stdout vs function signature; long long; exact wording; no debug prints</td>
+<td>[A]</td>
+<td>P0</td>
+<td>§4.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-debugging-bug-families-subpatterns">3.2 Debugging bug families &amp; subpatterns</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Bug family</th>
+<th>Examples / triggers</th>
+<th>Status</th>
+<th>Priority</th>
+<th>Worked Qs in Coding doc</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D01</td>
+<td>Boundary / off-by-one</td>
+<td><code>i &lt; n-1</code> vs <code>i &lt; n</code>, inclusive <code>[L,R]</code> with <code>&gt;</code> vs <code>&gt;=</code>, binary search lo/hi updates</td>
+<td>[R]</td>
+<td>P0</td>
+<td>DBG-01…DBG-05</td>
+</tr>
+<tr>
+<td>D02</td>
+<td>Missing reset / stale accumulator</td>
+<td><code>sum</code> outside loop, prefix not reset, visited/flag not cleared between cases</td>
+<td>[R]</td>
+<td>P0</td>
+<td>DBG-03, DBG-09</td>
+</tr>
+<tr>
+<td>D03</td>
+<td>Missing state update</td>
+<td>pointer not advanced, <code>cur</code> not set to target, window left not moved</td>
+<td>[R]</td>
+<td>P0</td>
+<td>DBG-01, DBG-02</td>
+</tr>
+<tr>
+<td>D04</td>
+<td>Wrong direction / sign / modulo</td>
+<td>circular distance <code>(t-c+n)%n</code> vs <code>(c-t+n)%n</code>, 1-based vs 0-based, negative modulo</td>
+<td>[R]</td>
+<td>P0</td>
+<td>DBG-01, DBG-06</td>
+</tr>
+<tr>
+<td>D05</td>
+<td>Empty / base case / null</td>
+<td>empty array, <code>n=0</code>, empty stack <code>top()</code>, recursion base, dummy head</td>
+<td>[A]</td>
+<td>P0</td>
+<td>DBG-07, DBG-13</td>
+</tr>
+<tr>
+<td>D06</td>
+<td>Integer overflow / wrong type</td>
+<td><code>int</code> sums, <code>mid=(lo+hi)/2</code>, factorial 20, counts up to 1e10</td>
+<td>[A]</td>
+<td>P0</td>
+<td>DBG-10</td>
+</tr>
+<tr>
+<td>D07</td>
+<td>Wrong comparator / operator precedence</td>
+<td><code>=</code> vs <code>==</code>, <code>&amp;&amp;</code> vs <code>&amp;</code>, <code>&lt;=</code> vs <code>&lt;</code>, comparator returning <code>a-b</code> overflow</td>
+<td>[A]</td>
+<td>P0</td>
+<td>DBG-14, DBG-15</td>
+</tr>
+<tr>
+<td>D08</td>
+<td>Loop variable / mutation bugs</td>
+<td><code>i++</code> inside + in for, erase while iterating, swap indices, duplicate pointer move</td>
+<td>[A]</td>
+<td>P1</td>
+<td>DBG-15, DBG-16</td>
+</tr>
+<tr>
+<td>D09</td>
+<td>Graph/grid traversal</td>
+<td>visited marked on pop not push, diagonal counted as neighbour, bounds check order, wrong directions</td>
+<td>[A]</td>
+<td>P1</td>
+<td>DBG-11, DBG-12</td>
+</tr>
+<tr>
+<td>D10</td>
+<td>Hash/DP bugs</td>
+<td>missing key init, wrong base <code>dp[0]=1</code>, iteration direction in knapsack, double counting</td>
+<td>[A]</td>
+<td>P1</td>
+<td>DBG-17, DBG-18</td>
+</tr>
+<tr>
+<td>D11</td>
+<td>String/char bugs</td>
+<td><code>'\0'</code>/length, ASCII case, spaces, substring bounds, in-place overwrite</td>
+<td>[A]</td>
+<td>P1</td>
+<td>DBG-19, DBG-20</td>
+</tr>
+<tr>
+<td>D12</td>
+<td>Linked list / tree</td>
+<td>null deref, losing next pointer, wrong merge link, wrong recursion return</td>
+<td>[A]</td>
+<td>P1</td>
+<td>§2.5 patterns</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-ai-coding-prompt-skills">3.3 AI-coding prompt skills</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Skill</th>
+<th>Why graded / how it fails</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P01</td>
+<td>Restate I/O + constraints + format</td>
+<td>Wrong reading of problem wastes entire token budget</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P02</td>
+<td>Choose approach before prompting</td>
+<td>Assistant guesses brute force O(n²) instead of hash/stack/window</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P03</td>
+<td>Name data structures, variables, invariant</td>
+<td>Reduces hallucinated or bloated code</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P04</td>
+<td>State time/space complexity target</td>
+<td>Proves understanding; forces efficient implementation</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P05</td>
+<td>List edge cases</td>
+<td>Hidden tests typically empty/single/duplicate/negative/overflow</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P06</td>
+<td>Fix language + signature + “code only”</td>
+<td>Wrong language selector caused 90 lines of C in 2026</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P07</td>
+<td>Token discipline (target 300–800)</td>
+<td>2,000-token cap includes follow-ups/output; long prose burns budget</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P08</td>
+<td>Verification protocol</td>
+<td>Run samples + edges; show exact failing input/expected/actual for fixes</td>
+<td>P0</td>
+</tr>
+<tr>
+<td>P09</td>
+<td>Complexity/explanation if asked</td>
+<td>Some platforms ask approach/complexity in prompt</td>
+<td>P1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="34-coding-question-list-master-index">3.4 Coding question list — master index</h3>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Problem</th>
+<th>Pattern</th>
+<th>Round type</th>
+<th>Source tag</th>
+<th>Solution in Coding doc</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COD-01</td>
+<td>Minimum Category Replacements (1/2/3)</td>
+<td>frequency count</td>
+<td>AI coding</td>
+<td>2026 recall</td>
+<td>§5 #1</td>
+</tr>
+<tr>
+<td>COD-02</td>
+<td>Count Equal Pairs / shoes</td>
+<td>hash map / sort</td>
+<td>AI coding</td>
+<td>2026 recall</td>
+<td>§5 #2</td>
+</tr>
+<tr>
+<td>COD-03</td>
+<td>Next Greater Element</td>
+<td>monotonic stack</td>
+<td>AI coding</td>
+<td>2026 recall</td>
+<td>§5 #3</td>
+</tr>
+<tr>
+<td>COD-04</td>
+<td>Max Prime Subarray Sum</td>
+<td>prefix sums + sieve</td>
+<td>AI coding</td>
+<td>2026 recall</td>
+<td>§5 #4</td>
+</tr>
+<tr>
+<td>COD-05</td>
+<td>Circular Route Cost</td>
+<td>modulo arithmetic</td>
+<td>debug / AI coding</td>
+<td>2026 recall family</td>
+<td>§5 #5</td>
+</tr>
+<tr>
+<td>COD-06</td>
+<td>Count Subarrays with Sum in [L, R]</td>
+<td>two pointers / prefix</td>
+<td>debug / AI coding</td>
+<td>2026 recall family</td>
+<td>§5 #6</td>
+</tr>
+<tr>
+<td>COD-07</td>
+<td>Product of Array Except Self</td>
+<td>prefix/suffix</td>
+<td>interview / DSA</td>
+<td>13 LPA recall</td>
+<td>§5 #7</td>
+</tr>
+<tr>
+<td>COD-08</td>
+<td>Group Anagrams</td>
+<td>hash signature</td>
+<td>interview / DSA</td>
+<td>13 LPA recall</td>
+<td>§5 #8</td>
+</tr>
+<tr>
+<td>COD-09</td>
+<td>Third Largest Distinct</td>
+<td>top-k variables</td>
+<td>interview / debug</td>
+<td>reported interview</td>
+<td>§5 #9</td>
+</tr>
+<tr>
+<td>COD-10</td>
+<td>Second Minimum in O(N)</td>
+<td>single pass</td>
+<td>interview</td>
+<td>13 LPA recall</td>
+<td>§5 #10</td>
+</tr>
+<tr>
+<td>COD-11</td>
+<td>Move String Final Coordinates</td>
+<td>simulation</td>
+<td>interview</td>
+<td>13 LPA recall</td>
+<td>§5 #11</td>
+</tr>
+<tr>
+<td>COD-12</td>
+<td>Top K Frequent Elements</td>
+<td>heap / bucket</td>
+<td>DSA</td>
+<td>reported bank</td>
+<td>§5 #12</td>
+</tr>
+<tr>
+<td>COD-13</td>
+<td>Two Sum / pair sum variants</td>
+<td>hash map / two pointers</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-14</td>
+<td>Maximum Subarray (Kadane) + circular variant</td>
+<td>DP / prefix</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-15</td>
+<td>Longest Substring Without Repeating Characters</td>
+<td>sliding window</td>
+<td>DSA</td>
+<td>reported bank</td>
+<td>§5 #13</td>
+</tr>
+<tr>
+<td>COD-16</td>
+<td>Longest Subarray Sum = K (positives / general)</td>
+<td>window / prefix map</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-17</td>
+<td>Merge Intervals / insert interval</td>
+<td>sort + sweep</td>
+<td>DSA / debug</td>
+<td>reported bank</td>
+<td>§5 #14</td>
+</tr>
+<tr>
+<td>COD-18</td>
+<td>Rotate Array right by K</td>
+<td>reversal</td>
+<td>debugging</td>
+<td>14 Oct recall</td>
+<td>§5 #15</td>
+</tr>
+<tr>
+<td>COD-19</td>
+<td>First/Last Position in Sorted Array</td>
+<td>binary search</td>
+<td>debugging / DSA</td>
+<td>classic</td>
+<td>§2 + §6</td>
+</tr>
+<tr>
+<td>COD-20</td>
+<td>Search in Rotated Sorted Array</td>
+<td>binary search</td>
+<td>DSA</td>
+<td>reported bank</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-21</td>
+<td>Valid Parentheses / min removals</td>
+<td>stack</td>
+<td>debug / DSA</td>
+<td>classic</td>
+<td>§2 + §6</td>
+</tr>
+<tr>
+<td>COD-22</td>
+<td>Daily Temperatures / next greater variants</td>
+<td>monotonic stack</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-23</td>
+<td>Sliding Window Maximum</td>
+<td>deque</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-24</td>
+<td>Reverse Linked List / detect cycle / middle</td>
+<td>linked list pointers</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-25</td>
+<td>Merge Two Sorted Lists / arrays</td>
+<td>two pointers</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-26</td>
+<td>Valid BST / BST kth smallest / LCA</td>
+<td>tree traversal</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-27</td>
+<td>Level Order / right view of binary tree</td>
+<td>BFS queue</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-28</td>
+<td>Number of Islands / flood fill</td>
+<td>BFS/DFS grid</td>
+<td>DSA / debug</td>
+<td>13–16 pattern</td>
+<td>§2 + §6 list</td>
+</tr>
+<tr>
+<td>COD-29</td>
+<td>Cycle in directed graph / course schedule</td>
+<td>topological sort</td>
+<td>DSA</td>
+<td>higher package</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-30</td>
+<td>Climbing Stairs / House Robber / Coin Change</td>
+<td>1D DP</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-31</td>
+<td>0/1 Knapsack / Subset Sum / Partition</td>
+<td>2D DP</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-32</td>
+<td>LCS / Edit Distance awareness</td>
+<td>2D DP</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-33</td>
+<td>Group-wise minimum swaps (1/2/3)</td>
+<td>grouping / greedy</td>
+<td>AI coding</td>
+<td>2026 low-confidence recall</td>
+<td>§6 note</td>
+</tr>
+<tr>
+<td>COD-34</td>
+<td>Product queries (Type1/2/3)</td>
+<td>simulation / filtering</td>
+<td>DSA</td>
+<td>13–16 recall</td>
+<td>§4.4 + §6</td>
+</tr>
+<tr>
+<td>COD-35</td>
+<td>Largest prime subarray <em>sum</em> variant with bigger N</td>
+<td>prefix + number theory</td>
+<td>DSA</td>
+<td>stretch</td>
+<td>§6 note</td>
+</tr>
+<tr>
+<td>COD-36</td>
+<td>Subarray sum divisible by K</td>
+<td>prefix sum + mod map</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-37</td>
+<td>Majority Element (Boyer-Moore)</td>
+<td>voting</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-38</td>
+<td>Trapping Rain Water / Container With Most Water</td>
+<td>two pointers / stack</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-39</td>
+<td>Kth Largest Element</td>
+<td>heap / quickselect</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-40</td>
+<td>Spiral Matrix / Set Matrix Zeroes</td>
+<td>matrix indexing</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-41</td>
+<td>Grid shortest path (BFS)</td>
+<td>unweighted BFS</td>
+<td>DSA</td>
+<td>higher package</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-42</td>
+<td>Word frequency / anagram / palindrome checks</td>
+<td>strings + hash</td>
+<td>DSA</td>
+<td>classic</td>
+<td>§6 list</td>
+</tr>
+<tr>
+<td>COD-43</td>
+<td>SQL: second/nth highest salary, dept averages, duplicates, self-join</td>
+<td>SQL</td>
+<td>live interview / OA</td>
+<td>reported interviews</td>
+<td>Technical §4</td>
+</tr>
+<tr>
+<td>COD-44</td>
+<td>SQL: find customers with no orders / consecutive numbers</td>
+<td>SQL</td>
+<td>live interview</td>
+<td>classic</td>
+<td>Technical §4</td>
+</tr>
+<tr>
+<td>COD-45</td>
+<td>Mini project feature: pagination (API + UI), search/filter, CRUD, auth guard</td>
+<td>full-stack</td>
+<td>13–16 feature round</td>
+<td>2026 recall</td>
+<td>Coding §4.6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Debugging question bank:</strong> 20 buggy programs with fixes in <code>03_Coding_Deep_Notes.md</code> §2.6 (DBG-01…DBG-20).
+<strong>Coding problem list:</strong> 45 entries above; 15 fully worked solutions in §5; remaining 30 with pattern/approach/complexity in §6.</p>
+<hr />
+<h2 id="4-study-sequence-how-to-use-these-documents">4. Study sequence (how to use these documents)</h2>
+<ol>
+<li><strong>Pass 1 — P0 only (Days 1–4):</strong> read AI Literacy §§2–7 + Technical §§2–8, tick every P0 row above.</li>
+<li><strong>Pass 2 — question banks:</strong> solve AI 40 MCQs + Technical 45 MCQs; for every miss, write concept → trap → rule.</li>
+<li><strong>Pass 3 — labs (Days 5–7):</strong> 20 debugging questions (timed 20 min each, at least 8 written out), 6–8 AI-coding prompts, then 15 worked coding solutions without looking.</li>
+<li><strong>Pass 4 — P1 topics + mocks (Days 8–10):</strong> read remaining P1 sections, add 10 P1 MCQs from each bank, then take the full mock on the earlier website or a self-timed set.</li>
+</ol>
+<p><strong>Coverage promise:</strong> every [A]/[S] topic here is standard CS/SE/AI-literacy material for a fresher software-engineering assessment; none is invented. If a topic is [S], learn the definition, one use case and one limitation — do not spend hours on proofs or exotic implementations.</p>
+<div class="footer"><span>Exceller 2027 Deep Notes · independent study compilation</span><span>No official or leaked questions · verify with your college/Superset instructions</span></div>
+</div></body></html>

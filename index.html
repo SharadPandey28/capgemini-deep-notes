@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Capgemini Exceller 2027 — Deep Notes Pack</title><style>
+:root{--ink:#102033;--muted:#5e6c80;--teal:#0c7f71;--amber:#b56810;--line:#ddd6c8;--paper:#fbf9f4;--soft:#f3efe5;--coral:#b23b36;--violet:#4f3fa4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:#1b2636;font:15.5px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.page{max-width:980px;margin:0 auto;padding:34px 44px 80px;background:#fffdf9;box-shadow:0 8px 40px rgba(15,25,40,.08);min-height:100vh}
+.cover{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:22px}
+.cover .eyebrow{font:700 10.5px/1.4 Consolas,monospace;letter-spacing:.13em;color:var(--teal);text-transform:uppercase}
+.cover h1{font-size:31px;line-height:1.15;letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+.cover .meta{font:12px/1.5 Consolas,monospace;color:var(--muted)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.22;letter-spacing:-.02em}
+h2{font-size:23px;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 8px}
+h4{font-size:15.5px;margin:18px 0 6px}
+p{margin:8px 0}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid #b9e2db}
+strong{color:#0c1727}
+ul,ol{padding-left:1.35em;margin:8px 0}
+li{margin:4px 0}
+code{font:12.5px/1.5 Consolas,"Cascadia Code",monospace;background:#f1ede4;padding:1.5px 4px;border-radius:4px;color:#24364b}
+pre{background:#0d1a2b;color:#dbe7f4;padding:13px 15px;border-radius:9px;overflow-x:auto;font:12px/1.6 Consolas,"Cascadia Code",monospace;page-break-inside:avoid}
+pre code{background:none;color:inherit;padding:0;font:inherit}
+blockquote{margin:14px 0;padding:11px 15px;background:#eef9f6;border-left:4px solid var(--teal);border-radius:0 8px 8px 0;color:#17443e;font-size:14px}
+blockquote p{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:13px;line-height:1.5;page-break-inside:auto}
+thead{background:#102033;color:#fff}
+th{text-align:left;padding:8px 9px;font-weight:650;font-size:11.5px;letter-spacing:.02em;vertical-align:bottom}
+td{padding:8px 9px;border-bottom:1px solid #e8e2d7;vertical-align:top}
+tbody tr:nth-child(even){background:#fbf8f1}
+tr{page-break-inside:avoid}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.toc{background:#f5f1e8;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:18px 0 26px;font-size:13px}
+.toc .toc-title{font:700 10px/1.4 Consolas,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+.toc ul{margin:0;padding-left:16px}
+.toc .toc{border:0;background:transparent;padding:0;margin:0}
+.toc>ul{padding-left:0;list-style:none;padding-left:0}
+.toc li{margin:2px 0}
+.toc a{border:0;color:#163a55}
+.footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nav a{font:600 12px/1.2 "Segoe UI",sans-serif;border:1px solid var(--line);background:#fff;padding:7px 11px;border-radius:999px;color:var(--ink);text-decoration:none}
+.nav a:hover{border-color:var(--teal);color:var(--teal)}
+.nav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.index-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.idx-card{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f2;text-decoration:none;color:inherit}
+.idx-card:hover{border-color:var(--teal);background:#f3fbf9}
+.idx-card h3{margin:0 0 5px;font-size:17px}
+.idx-card p{margin:0;font-size:13px;color:var(--muted)}
+.idx-card .tag{font:700 9.5px/1 Consolas,monospace;letter-spacing:.1em;color:var(--teal);text-transform:uppercase;display:block;margin-bottom:6px}
+@media(max-width:760px){.page{padding:20px 16px 50px}.index-grid{grid-template-columns:1fr}.cover h1{font-size:25px}table{font-size:11.5px}th,td{padding:6px}}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .page{max-width:none;box-shadow:none;padding:0;background:#fff}
+  .nav,.no-print{display:none!important}
+  .toc{page-break-after:always;background:#fff}
+  h2{page-break-after:avoid;margin-top:20px}
+  h3{page-break-after:avoid}
+  pre,blockquote,table{page-break-inside:avoid}
+  a{color:#164b6b;border:0}
+  .cover h1{font-size:22pt}
+}
+</style></head><body><div class="page">
+<header class="cover"><div class="eyebrow">Separate from the interactive Prep Lab website</div><h1>Capgemini Exceller 2027 — Deep Notes Pack</h1><div class="meta">Master topic list · AI Literacy · Technical MCQs · Coding rounds · compiled 20 Dec 2026</div></header>
+<p>This pack is for <strong>depth</strong>: complete topic lists (including adjacent topics candidates didn’t mention), detailed explanations, and new question banks with worked answers. Use the earlier interactive website for timed mocks and progress tracking.</p>
+<div class="callout" style="margin:14px 0;padding:12px 15px;background:#eef9f6;border-left:4px solid #0c7f71;border-radius:0 8px 8px 0;font-size:13.5px"><strong>Reading order:</strong> 00 Master List → 01 AI Literacy → 02 Technical → 03 Coding. Each HTML page has a “print / save as PDF” friendly layout; PDFs are also in the <code>pdf/</code> folder.</div>
+<div class="index-grid"><a class="idx-card" href="00_MASTER_TOPIC_LIST.html"><span class="tag">Document · open / print to PDF</span><h3>Master Topic List & Evidence Tracker</h3><p>Checkable master list of every AI Literacy, Technical and Coding topic with [R] reported / [A] adjacent / [S] stretch tags and P0/P1/P2 priorities.</p></a><a class="idx-card" href="01_AI_Literacy_Deep_Notes.html"><span class="tag">Document · open / print to PDF</span><h3>AI Literacy — Deep Notes & 40-Question Bank</h3><p>LLM foundations, classical ML metrics, prompting, RAG, agents/MCP, responsible AI, evaluation, AI-assisted testing + 40 applied MCQs with explanations.</p></a><a class="idx-card" href="02_Technical_Deep_Notes.html"><span class="tag">Document · open / print to PDF</span><h3>Technical MCQs — Deep Notes & 45-Question Bank</h3><p>Pseudocode, DSA, DBMS/SQL, OOP/C++, OS, networks, Git/DevOps/cloud, security, testing + 45 applied MCQs with explanations.</p></a><a class="idx-card" href="03_Coding_Deep_Notes.html"><span class="tag">Document · open / print to PDF</span><h3>Coding Rounds — Playbook, Debugging Drills & Solutions</h3><p>Debugging bug families + 20 drills, AI-coding prompt playbook, prompt writing, 13–16 LPA repo/feature track, 15 worked C++ solutions, 45-question coding index.</p></a></div>
+<h2 style="margin-top:30px">Tags used everywhere</h2>
+<table><thead><tr><th>Tag</th><th>Meaning</th><th>How to study it</th></tr></thead><tbody>
+<tr><td><strong>[R] Reported</strong></td><td>Explicitly recalled by 2026 candidates or in the attached brief for this drive season.</td><td>Know cold; drill applied questions and time pressure.</td></tr>
+<tr><td><strong>[A] Adjacent</strong></td><td>Not specifically mentioned by candidates, but standard fresher assessment material and fair game.</td><td>Learn definition + one example + one trade-off. This is where “not mentioned” surprises come from.</td></tr>
+<tr><td><strong>[S] Stretch</strong></td><td>Lower-probability edge or deeper awareness topic.</td><td>One-line idea only; never before P0/P1 is solid.</td></tr>
+</tbody></table>
+<div class="footer"><span>Exceller 2027 Deep Notes · independent study compilation</span><span>No official or leaked questions · verify with your college/Superset instructions</span></div>
+</div></body></html>

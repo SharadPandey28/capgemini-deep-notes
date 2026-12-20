@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: capgemini-deep-notes
+    runtime: static
+    branch: main
+    buildCommand: echo "Static site - no build step required"
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /pdf/*
+        name: Cache-Control
+        value: public, max-age=3600

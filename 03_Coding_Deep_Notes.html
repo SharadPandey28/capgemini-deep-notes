@@ -1,0 +1,736 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coding Rounds — Deep Playbook, 20 Debugging Drills, 45 Coding Questions &amp; 15 Worked Solutions</title><style>
+:root{--ink:#102033;--muted:#5e6c80;--teal:#0c7f71;--amber:#b56810;--line:#ddd6c8;--paper:#fbf9f4;--soft:#f3efe5;--coral:#b23b36;--violet:#4f3fa4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:#1b2636;font:15.5px/1.65 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.page{max-width:980px;margin:0 auto;padding:34px 44px 80px;background:#fffdf9;box-shadow:0 8px 40px rgba(15,25,40,.08);min-height:100vh}
+.cover{border-bottom:3px solid var(--ink);padding-bottom:16px;margin-bottom:22px}
+.cover .eyebrow{font:700 10.5px/1.4 Consolas,monospace;letter-spacing:.13em;color:var(--teal);text-transform:uppercase}
+.cover h1{font-size:31px;line-height:1.15;letter-spacing:-.03em;margin:8px 0 6px;color:var(--ink)}
+.cover .meta{font:12px/1.5 Consolas,monospace;color:var(--muted)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.22;letter-spacing:-.02em}
+h2{font-size:23px;margin:34px 0 10px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:18px;margin:24px 0 8px}
+h4{font-size:15.5px;margin:18px 0 6px}
+p{margin:8px 0}
+a{color:var(--teal);text-decoration:none;border-bottom:1px solid #b9e2db}
+strong{color:#0c1727}
+ul,ol{padding-left:1.35em;margin:8px 0}
+li{margin:4px 0}
+code{font:12.5px/1.5 Consolas,"Cascadia Code",monospace;background:#f1ede4;padding:1.5px 4px;border-radius:4px;color:#24364b}
+pre{background:#0d1a2b;color:#dbe7f4;padding:13px 15px;border-radius:9px;overflow-x:auto;font:12px/1.6 Consolas,"Cascadia Code",monospace;page-break-inside:avoid}
+pre code{background:none;color:inherit;padding:0;font:inherit}
+blockquote{margin:14px 0;padding:11px 15px;background:#eef9f6;border-left:4px solid var(--teal);border-radius:0 8px 8px 0;color:#17443e;font-size:14px}
+blockquote p{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:13px;line-height:1.5;page-break-inside:auto}
+thead{background:#102033;color:#fff}
+th{text-align:left;padding:8px 9px;font-weight:650;font-size:11.5px;letter-spacing:.02em;vertical-align:bottom}
+td{padding:8px 9px;border-bottom:1px solid #e8e2d7;vertical-align:top}
+tbody tr:nth-child(even){background:#fbf8f1}
+tr{page-break-inside:avoid}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.toc{background:#f5f1e8;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:18px 0 26px;font-size:13px}
+.toc .toc-title{font:700 10px/1.4 Consolas,monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-bottom:6px}
+.toc ul{margin:0;padding-left:16px}
+.toc .toc{border:0;background:transparent;padding:0;margin:0}
+.toc>ul{padding-left:0;list-style:none;padding-left:0}
+.toc li{margin:2px 0}
+.toc a{border:0;color:#163a55}
+.footer{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.nav a{font:600 12px/1.2 "Segoe UI",sans-serif;border:1px solid var(--line);background:#fff;padding:7px 11px;border-radius:999px;color:var(--ink);text-decoration:none}
+.nav a:hover{border-color:var(--teal);color:var(--teal)}
+.nav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.index-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.idx-card{display:block;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fbf8f2;text-decoration:none;color:inherit}
+.idx-card:hover{border-color:var(--teal);background:#f3fbf9}
+.idx-card h3{margin:0 0 5px;font-size:17px}
+.idx-card p{margin:0;font-size:13px;color:var(--muted)}
+.idx-card .tag{font:700 9.5px/1 Consolas,monospace;letter-spacing:.1em;color:var(--teal);text-transform:uppercase;display:block;margin-bottom:6px}
+@media(max-width:760px){.page{padding:20px 16px 50px}.index-grid{grid-template-columns:1fr}.cover h1{font-size:25px}table{font-size:11.5px}th,td{padding:6px}}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.5}
+  .page{max-width:none;box-shadow:none;padding:0;background:#fff}
+  .nav,.no-print{display:none!important}
+  .toc{page-break-after:always;background:#fff}
+  h2{page-break-after:avoid;margin-top:20px}
+  h3{page-break-after:avoid}
+  pre,blockquote,table{page-break-inside:avoid}
+  a{color:#164b6b;border:0}
+  .cover h1{font-size:22pt}
+}
+</style></head><body><div class="page">
+<div class="nav no-print"><a href="index.html">Index</a><a href="00_MASTER_TOPIC_LIST.html">Master Topic List & Evidence Tracker</a><a href="01_AI_Literacy_Deep_Notes.html">AI Literacy</a><a href="02_Technical_Deep_Notes.html">Technical MCQs</a><a href="03_Coding_Deep_Notes.html" class="active">Coding Rounds</a></div>
+<header class="cover"><div class="eyebrow">Capgemini Exceller 2027 · Deep Notes Pack · Separate from the Prep Lab website</div><h1>Coding Rounds — Deep Playbook, 20 Debugging Drills, 45 Coding Questions &amp; 15 Worked Solutions</h1><div class="meta">Compiled 20 Dec 2026 · candidate-reported tags [R]/[A]/[S] · not an official Capgemini document</div></header>
+<div class="toc"><div class="toc-title">On this page</div><div class="toc">
+<ul>
+<li><a href="#1-the-coding-rounds-what-exists-and-what-is-graded">1. The coding rounds — what exists and what is graded</a></li>
+<li><a href="#2-debugging-mastery">2. Debugging Mastery</a></li>
+<li><a href="#3-ai-assisted-coding-playbook">3. AI-Assisted Coding Playbook</a></li>
+<li><a href="#4-higher-package-track-alpharoot-1316-lpa">4. Higher-Package Track (Alpha/Root 13–16 LPA)</a></li>
+<li><a href="#5-fifteen-fully-worked-solutions-c17">5. Fifteen Fully Worked Solutions (C++17)</a></li>
+<li><a href="#6-remaining-coding-question-list-pattern-approach-complexity">6. Remaining Coding Question List — Pattern, Approach &amp; Complexity</a></li>
+<li><a href="#7-coding-round-revision-sheet">7. Coding Round Revision Sheet</a></li>
+</ul>
+</div>
+</div>
+
+<p><strong>Separate deep-notes pack</strong> · Capgemini Exceller 2027 · compiled 20 Dec 2026<br />
+Companion docs: <code>00_MASTER_TOPIC_LIST.md</code> · <code>01_AI_Literacy_Deep_Notes.md</code> · <code>02_Technical_Deep_Notes.md</code></p>
+<blockquote>
+<p><strong>Tags:</strong> <strong>[R]</strong> = reported from 2026 drives · <strong>[A]</strong> = adjacent/fair-game pattern · <strong>[S]</strong> = stretch/awareness.<br />
+<strong>Important:</strong> 2026 questions are candidate-reconstructed, not official. This document teaches the underlying pattern and gives fresh practice variants so you can handle changed wording, constraints or languages.</p>
+</blockquote>
+<hr />
+<h2 id="1-the-coding-rounds-what-exists-and-what-is-graded">1. The coding rounds — what exists and what is graded</h2>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Typical format</th>
+<th>What is graded</th>
+<th>Reported in 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Debugging</strong></td>
+<td>1 task, 20–25 min; statement + buggy code + test cases</td>
+<td>Correct output, minimal fix, edge handling; language usually C/C++/Java (Python on some slots)</td>
+<td>Core OA</td>
+</tr>
+<tr>
+<td><strong>AI-Assisted Coding</strong></td>
+<td>1 DSA-style task, ≈45 min, built-in assistant, reported ≈2,000-token budget</td>
+<td>Understanding, prompt quality, chosen approach/data structure, complexity, token discipline, review &amp; verification, final code</td>
+<td>Core OA</td>
+</tr>
+<tr>
+<td><strong>DSA coding</strong></td>
+<td>25 min, LeetCode-style function, hidden tests</td>
+<td>Correct + efficient solution under time pressure; handle constraints/edge cases</td>
+<td>Alpha/Root 13–16 LPA OA</td>
+</tr>
+<tr>
+<td><strong>Prompt Engineering</strong></td>
+<td>≈20 min, write a prompt for logs/business data to produce strict output</td>
+<td>Precise instructions, output schema/format, edge cases, no fluff</td>
+<td>Alpha/Root 13–16 LPA OA</td>
+</tr>
+<tr>
+<td><strong>AI-Assisted Repo Debugging</strong></td>
+<td>≈25–30 min, existing React/Django/Node/Flask/Spring repo; assistant available</td>
+<td>Localise and fix a real full-stack bug; test passes; don’t trust assistant blindly</td>
+<td>Alpha/Root 13–16 LPA OA</td>
+</tr>
+<tr>
+<td><strong>AI-Assisted Feature Development</strong></td>
+<td>≈40–45 min, extend same repo</td>
+<td>Working end-to-end feature (API + UI), clean integration, tests/manual verification</td>
+<td>Alpha/Root 13–16 LPA OA</td>
+</tr>
+<tr>
+<td><strong>Live interview coding</strong></td>
+<td>Arrays/strings/BFS/DFS/SQL explained live</td>
+<td>Correct code, reasoning aloud, complexity, edge cases</td>
+<td>Interviews (11/13 LPA)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Universal invariants:</strong> read input/output format exactly; use 64-bit when sums/products/answers can exceed ~2×10^9; test empty/single/duplicate/negative/max cases; never submit code you can’t explain; complexity must match constraints.</p>
+<hr />
+<h2 id="2-debugging-mastery">2. Debugging Mastery</h2>
+<h3 id="21-the-20-minute-protocol">2.1 The 20-minute protocol</h3>
+<ol>
+<li><strong>Read the contract (3 min):</strong> input format, output format, 0/1-based indexing, inclusive/exclusive bounds, duplicates/negatives allowed, constraints.</li>
+<li><strong>Reproduce the sample (4 min):</strong> execute buggy code by hand; find the first variable/state that diverges from expected output.</li>
+<li><strong>Localise (4 min):</strong> identify bug family (table below); inspect only the relevant loop/branch; don’t rewrite.</li>
+<li><strong>Patch minimally (5 min):</strong> change the smallest number of lines; preserve signature/approach and complexity.</li>
+<li><strong>Sweep edges (4 min):</strong> n=1, empty, all equal, negatives/zero, wrap-around, max constraints, overflow; run every visible test.</li>
+</ol>
+<h3 id="22-bug-family-scanner">2.2 Bug-family scanner</h3>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>What to inspect</th>
+<th>Typical fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Boundary/off-by-one</td>
+<td>loop <code>&lt;</code> vs <code>&lt;=</code>, start index 0/1, <code>[L,R]</code> equality</td>
+<td><code>&gt;= L</code>, <code>i &lt; n</code>, <code>lo = mid+1</code> correctly</td>
+</tr>
+<tr>
+<td>Missing reset</td>
+<td>accumulator/visited declared outside loop, static/global arrays reused across tests</td>
+<td>reset per iteration/test</td>
+</tr>
+<tr>
+<td>Missing update</td>
+<td>pointer not advanced, <code>cur</code> not set, <code>left</code> not moved, both pointers swapped wrong</td>
+<td>update state after action</td>
+</tr>
+<tr>
+<td>Direction/sign/modulo</td>
+<td>clockwise vs counter-clockwise, <code>(cur - t + n)%n</code> vs <code>(t - cur + n)%n</code>, negative modulo</td>
+<td>derive formula on small n</td>
+</tr>
+<tr>
+<td>Empty/base/null</td>
+<td><code>a[0]</code> on empty, <code>st.top()</code> on empty, recursion base missing, <code>head == null</code></td>
+<td>guard + base case</td>
+</tr>
+<tr>
+<td>Type/overflow</td>
+<td><code>int</code> sums/products, <code>lo+hi</code>, float for money, comparator subtraction overflow</td>
+<td><code>long long</code>/<code>int64</code>, safe mid, <code>a &lt; b</code></td>
+</tr>
+<tr>
+<td>Wrong operator/precedence</td>
+<td><code>=</code> vs <code>==</code>, <code>&amp;&amp;</code> vs <code>&amp;</code>, <code>&gt;</code> vs <code>&gt;=</code>, post/pre-increment</td>
+<td>parenthesise, fix operator</td>
+</tr>
+<tr>
+<td>Mutation during traversal</td>
+<td>erase while iterating, skip after <code>i++</code> inside loop, overwrite needed chars</td>
+<td>new array/two-pointer/while</td>
+</tr>
+<tr>
+<td>Graph/grid BFS/DFS</td>
+<td>visited marked on pop, diagonal moves, boundaries after access, queue/stack confusion</td>
+<td>mark on enqueue, bounds first, 4-dir arrays</td>
+</tr>
+<tr>
+<td>DP/hash</td>
+<td>wrong base (<code>dp[0]</code>), iteration direction, missing key init, <code>mp[x]</code> in lookup</td>
+<td>test smallest DP table; use <code>find</code>/<code>count</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="23-language-specific-traps">2.3 Language-specific traps</h3>
+<ul>
+<li><strong>C/C++:</strong> signed overflow undefined; <code>sizeof</code>/unsigned comparisons; <code>vector&lt;int&gt; a(n)</code> zeros; <code>int</code> division truncates; <code>getline</code> after <code>cin &gt;&gt;</code> needs <code>ignore</code>; missing <code>return</code> in non-void; <code>NULL</code> deref; comparator must be strict weak ordering.</li>
+<li><strong>Java:</strong> <code>==</code> on Strings/objects compares references (use <code>.equals</code>); <code>Integer</code> cache/<code>==</code>; integer division; overflow silently wraps; <code>NullPointerException</code>; <code>ArrayIndexOutOfBounds</code>; <code>ConcurrentModificationException</code>; no unsigned int; use <code>long</code>, <code>StringBuilder</code>.</li>
+<li><strong>Python:</strong> <code>//</code> floors negatives, <code>%</code> sign follows divisor; mutable default args (<code>def f(a=[])</code>); indentation/logic vs braces; <code>is</code> vs <code>==</code>; modifying list while iterating; recursion depth limit (~1000); <code>int</code> arbitrary precision.</li>
+<li><strong>Input formats:</strong> C++ use <code>ios::sync_with_stdio(false); cin.tie(nullptr);</code>; if function signature is given, do <strong>not</strong> add <code>main</code>/I/O.</li>
+</ul>
+<h3 id="24-twenty-debugging-drills-spot-the-bug-apply-the-fix">2.4 Twenty debugging drills — spot the bug, apply the fix</h3>
+<p>Each: buggy idea → fix → test to verify. Original drills mapped to the families above.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Buggy code / idea</th>
+<th>Bug &amp; minimal fix</th>
+<th>Verify with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DBG-01 [R]</strong></td>
+<td><code>dist = (cur - t + n) % n; total += dist;</code> (loop over targets, <code>cur</code> never changed)</td>
+<td>Counter-clockwise + missing update → <code>dist = (t - cur + n) % n; total += dist; cur = t;</code></td>
+<td>n=5, targets [4,1], start 1 → 5</td>
+</tr>
+<tr>
+<td><strong>DBG-02</strong></td>
+<td><code>while (l &lt; r) { swap(s[l++], s[r]); }</code></td>
+<td><code>r</code> never decremented → <code>swap(s[l++], s[r--])</code></td>
+<td><code>"abcd"</code> → <code>"dcba"</code></td>
+</tr>
+<tr>
+<td><strong>DBG-03 [R]</strong></td>
+<td><code>long long sum=0; for i { for j=i.. { sum += a[j]; if(sum&gt;L &amp;&amp; sum&lt;=R) ans++; } }</code></td>
+<td>sum not reset per i; <code>&gt;</code> excludes L → move <code>sum=0</code> inside outer loop; <code>sum&gt;=L &amp;&amp; sum&lt;=R</code></td>
+<td>a=[1,2,3], L=3,R=4 → 2</td>
+</tr>
+<tr>
+<td><strong>DBG-04</strong></td>
+<td>Prefix-map <code>cnt[0]=1; for x: sum+=x; cnt[sum]++; ans+=cnt[sum-k];</code></td>
+<td>Inserts current prefix before lookup → counts empty subarray when k=0 → swap order: <code>ans += cnt[sum-k]; cnt[sum]++;</code></td>
+<td>a=[1,2,3], k=3 → 2 ([3],[1,2]); k=0 → 0 with positives</td>
+</tr>
+<tr>
+<td><strong>DBG-05 [A]</strong></td>
+<td><code>if (a[mid] == x) { ans=mid; lo=mid+1; }</code></td>
+<td>Finds last occurrence → for first set <code>hi=mid-1</code>; use <code>mid = lo+(hi-lo)/2</code></td>
+<td>[1,2,2,2,3], x=2 → 1</td>
+</tr>
+<tr>
+<td><strong>DBG-06 [R]</strong></td>
+<td><code>reverse(nums,0,n-1); reverse(nums,0,k-1); reverse(nums,k,n-1);</code></td>
+<td>k not normalised → <code>if(n==0)return; k%=n;</code> before reversals</td>
+<td>[1,2,3,4,5], k=7 → [4,5,1,2,3]</td>
+</tr>
+<tr>
+<td><strong>DBG-07</strong></td>
+<td>On closing bracket: <code>char t=st.top(); st.pop();</code> without checking type; no empty check</td>
+<td>Crashes on <code>")"</code>; accepts <code>"(]"</code> → check <code>st.empty()</code> first; compare matching pair before pop</td>
+<td><code>"([{}])"</code> true, <code>"(]"</code> false, <code>"))"</code> false</td>
+</tr>
+<tr>
+<td><strong>DBG-08 [A]</strong></td>
+<td>Longest substring: <code>if(last.count(c)) left = last[c];</code></td>
+<td>Left can move backwards → <code>left = max(left, last[c]+1)</code>; update <code>last[c]=i</code></td>
+<td><code>"abba"</code> → 2 (<code>"ab"</code>/<code>"bb"</code>? longest is <code>"ab"</code> or <code>"ba"</code> = 2)</td>
+</tr>
+<tr>
+<td><strong>DBG-09 [R]</strong></td>
+<td><code>freq[x]++; pairs += freq[x]/2;</code></td>
+<td>Overcounts: count 3 adds another 1, count 4 adds 2 → <code>if(freq[x]%2==0) pairs++;</code> or sum <code>c/2</code> after loop</td>
+<td>[5,5,5,5] → 2</td>
+</tr>
+<tr>
+<td><strong>DBG-10</strong></td>
+<td><code>int total=0; for(int x:a) total+=x; int mid=(lo+hi)/2;</code></td>
+<td>32-bit overflow / mid overflow → <code>long long total</code>, <code>mid=lo+(hi-lo)/2</code></td>
+<td>2×10^5 values ~10^9 → &gt; int</td>
+</tr>
+<tr>
+<td><strong>DBG-11 [A]</strong></td>
+<td>BFS islands: enqueue neighbour <code>'1'</code> but never mark it <code>'0'</code></td>
+<td>Re-enqueues cells forever / overcounts → <code>grid[nr][nc]='0';</code> before <code>q.push</code></td>
+<td>mixed 3×3 grid → 3 islands</td>
+</tr>
+<tr>
+<td><strong>DBG-12 [A]</strong></td>
+<td>Grid BFS marks <code>visited</code> only when popping; push every in-bounds neighbour without checking</td>
+<td>Same cell queued many times → OOM/TLE; mark on enqueue or skip if visited before push; distance = parent+1</td>
+<td>2×2 all ones → shortest 2</td>
+</tr>
+<tr>
+<td><strong>DBG-13</strong></td>
+<td><code>int mx = a[0];</code> for max; <code>int mn = 0;</code> for min over negatives</td>
+<td>Crashes on empty; <code>mn=0</code> fails all-positive or all-negative depending</td>
+<td>empty → sentinel/handle; all negatives → initialize <code>a[0]</code>/<code>INT_MIN</code></td>
+</tr>
+<tr>
+<td><strong>DBG-14 [A]</strong></td>
+<td><code>sort(v.begin(), v.end(), [](auto a, auto b){ return a-b; });</code> with large ints / <code>return a&lt;=b;</code></td>
+<td>Comparator overflow or violates irreflexivity <code>comp(x,x)</code> false → <code>return a &lt; b</code> or compare tuple/long long</td>
+<td>sort values ±2×10^9</td>
+</tr>
+<tr>
+<td><strong>DBG-15</strong></td>
+<td><code>for (int i=0;i&lt;n;i++){ if(a[i]&lt;0){ i++; continue; } ans+=a[i]; }</code> (sum positives)</td>
+<td><code>i++</code> plus <code>continue</code> skips the element after every negative → remove the extra <code>i++</code>; <code>continue</code> alone; or filter in one pass</td>
+<td>[1,-2,3,4] → 8 (buggy gives 5)</td>
+</tr>
+<tr>
+<td><strong>DBG-16 [A]</strong></td>
+<td>Reverse list: <code>cur-&gt;next = prev; prev = cur; cur = cur-&gt;next;</code></td>
+<td>Lost next node after overwriting <code>cur-&gt;next</code> → save <code>nxt=cur-&gt;next</code> before reversing</td>
+<td>1→2→3→4 → 4→3→2→1</td>
+</tr>
+<tr>
+<td><strong>DBG-17 [A]</strong></td>
+<td>0/1 knapsack: <code>for w=wt..W dp[w]=max(dp[w],dp[w-wt]+val);</code></td>
+<td>Ascending w reuses item → loop <code>for w=W; w&gt;=wt; --w</code></td>
+<td>one item wt=2 val=3, W=4 → 3 not 6</td>
+</tr>
+<tr>
+<td><strong>DBG-18 [A]</strong></td>
+<td><code>dp[0]=0; for i=1..n dp[i]=dp[i-1]+dp[i-2];</code> for climb stairs (1/2 steps)</td>
+<td>Base <code>dp[0]</code> should be 1 (one way to stand at step 0); ensure dp[1]=1; avoid i-2 negative</td>
+<td>n=1→1, n=2→2, n=3→3</td>
+</tr>
+<tr>
+<td><strong>DBG-19</strong></td>
+<td><code>for (int i=0; i&lt;=s.size(); i++) if (isupper(s[i])) ...</code></td>
+<td><code>&lt;=</code> reads <code>'\0'</code>/out of bounds; <code>isupper</code> needs unsigned char → <code>i &lt; s.size()</code> and cast</td>
+<td><code>"aBc"</code> → 1 uppercase</td>
+</tr>
+<tr>
+<td><strong>DBG-20</strong></td>
+<td><code>for x: freq[x]++; if(freq[x]) ans++;</code> to count values appearing ≥2 times</td>
+<td>Counts every occurrence → <code>if(++freq[x] == 2) ans++;</code></td>
+<td>[1,1,2,2,2,3] → 2 (1 and 2)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="25-debugging-checklist-to-memorise">2.5 Debugging checklist to memorise</h3>
+<p><code>Contract → sample trace → first divergence → family → minimal patch → n=1/empty/duplicates/negatives/extremes → run visible tests.</code></p>
+<hr />
+<h2 id="3-ai-assisted-coding-playbook">3. AI-Assisted Coding Playbook</h2>
+<h3 id="31-what-the-grader-sees">3.1 What the grader sees</h3>
+<ol>
+<li><strong>Understanding</strong> — did you read constraints/format correctly?</li>
+<li><strong>Prompt quality</strong> — clear spec vs “solve this”.</li>
+<li><strong>Problem solving</strong> — sensible approach/data structure/complexity, not brute force by default.</li>
+<li><strong>Review &amp; adapt</strong> — did you test/inspect and fix failures intelligently?</li>
+<li><strong>Token discipline</strong> — reported ≈2,000-token budget per round; successful 2026 candidates used ≈350–800 tokens. Your prompt words + assistant code + follow-ups count.</li>
+</ol>
+<h3 id="32-prompt-framework-60140-words">3.2 Prompt framework (60–140 words)</h3>
+<p><code>[Language/version + role] + [Exact task] + [Input format] + [Output format] + [Constraints] + [Approach/data structure + complexity] + [Edge cases] + [Output-only instruction]</code></p>
+<p><strong>Template — implement:</strong></p>
+<blockquote>
+<p>Write a <strong>C++17</strong> program/function. Input: <strong>…</strong>. Output: <strong>…</strong>. Constraints: <strong>N ≤ …, values ≤ …</strong>. Use <strong>[data structure/pattern]</strong> and target <strong>O(…) time, O(…) space</strong>. Handle <strong>empty/N=1/duplicates/negative/large values</strong> with <strong>long long</strong> where needed. Follow the exact input/output format. Return <strong>only the complete code, no explanation</strong>.</p>
+</blockquote>
+<p><strong>Template — fix a failure:</strong></p>
+<blockquote>
+<p>For input <strong>…</strong>, expected <strong>…</strong>, actual <strong>…</strong>. The issue appears in <strong>[function/loop]</strong>, which currently <strong>…</strong>. Find the root cause and return <strong>only the minimal patch</strong>; keep the signature and <strong>O(…)</strong> approach.</p>
+</blockquote>
+<p><strong>Template — optimize/review:</strong></p>
+<blockquote>
+<p>Review this <strong>O(N²)</strong> solution for the problem above (<strong>N ≤ 2×10^5</strong>). Identify the bottleneck, propose an <strong>O(N log N)/O(N)</strong> approach using <strong>[pattern]</strong>, then return the optimized code only. Do not change the I/O format.</p>
+</blockquote>
+<h3 id="33-token-discipline-rules">3.3 Token discipline rules</h3>
+<ul>
+<li><strong>Check language + signature before typing.</strong> One 2026 candidate burned 800 tokens because C was still selected instead of C++, producing 90 lines of C.</li>
+<li><strong>Don’t ask for long explanations</strong> unless required; don’t paste the whole problem plus three alternative languages.</li>
+<li><strong>Decide the approach yourself.</strong> Name it in the prompt; assistants default to generic brute force when constraints are omitted.</li>
+<li><strong>Ask for one thing at a time only when needed:</strong> implementation first; follow-up only on a concrete failure.</li>
+<li><strong>No chit-chat, no “are you sure?” loops.</strong></li>
+<li><strong>Inspect before running:</strong> bounds, types, base cases, wrong language syntax, hidden extra output/prints.</li>
+</ul>
+<h3 id="34-verification-protocol-last-10-minutes">3.4 Verification protocol (last 10 minutes)</h3>
+<ol>
+<li>Run provided samples (if visible tests).</li>
+<li>Run your edge list: empty/smallest, all equal, duplicates, negatives/zero, max-size (overflow), sorted/reverse-sorted, wrap-around.</li>
+<li>Trace one nontrivial case manually.</li>
+<li>Compare complexity to constraints; if too slow, change approach—not variable names.</li>
+<li>Remove debug prints; match output format exactly.</li>
+</ol>
+<h3 id="35-prompt-engineering-section-1316-lpa-r">3.5 Prompt Engineering section (13–16 LPA) [R]</h3>
+<p>Reported task: given system/security logs, write a prompt so an AI identifies records with highest error frequency and returns strict CSV <code>{error_code},{date(YYYY-DD-MM)},{server_code},{endpoint}</code>. Another slot used banking/customer scenarios.</p>
+<p><strong>Prompt recipe for a strict-output task:</strong>
+1. Role/context: “You are a log analyst. You will receive rows with fields …”
+2. Definitions: what “highest error frequency” means (count, ties/ordering rule, top-N or all max).
+3. Exact output: header? delimiter, date format, field order, no prose/fences, one record per line.
+4. Parsing rules: case sensitivity, whitespace, malformed rows, duplicates, missing fields, timezone.
+5. Edge cases: no errors → output <code>NONE</code>; ties → sort by code/server or list all; large input → deterministic rule.
+6. Output-only and examples of one input row + expected output row.</p>
+<p><strong>Sample answer skeleton:</strong> <em>“You are a log analyst. Parse each record as <code>timestamp | error_code | server | endpoint</code> (split on <code>|</code>, trim spaces, ignore blank/malformed lines). Group valid lines by error_code and count occurrences. Keep records whose error_code has the maximum count; if ties, include all. Output only CSV header <code>ErrorCode,Date,Server,Endpoint</code> followed by one line per matching log record, date reformatted as YYYY-DD-MM, endpoint without query string, no markdown fences. If no valid errors exist output <code>NONE</code>. Example: …”</em></p>
+<h3 id="36-worked-prompt-minimum-category-replacements-68-words-91-tokens">3.6 Worked prompt — Minimum Category Replacements (≈68 words, 91 tokens)</h3>
+<blockquote>
+<p>Write a C++17 program. Input: N, then N integers, each 1, 2 or 3. In one operation replace any element with any category; print the minimum replacements needed so all elements have the same category. Use three frequency counters, no sorting: keep the maximum frequency and print N minus it. O(N) time, O(1) extra space. Handle N=1. Output only the code.</p>
+</blockquote>
+<p>This covers task, language, I/O, constraints, approach, complexity, edge case and output-only — the grader can see the reasoning before code appears.</p>
+<hr />
+<h2 id="4-higher-package-track-alpharoot-1316-lpa">4. Higher-Package Track (Alpha/Root 13–16 LPA)</h2>
+<h3 id="41-dsa-coding-25-minutes-r">4.1 DSA coding — 25 minutes [R]</h3>
+<ul>
+<li>Reported: <code>products</code> list <code>[name, year, price]</code> + <code>queries</code> (<code>Type1</code> year equals; <code>Type2</code> price &gt; x; <code>Type3</code> price &lt; x) → return <code>List&lt;List&lt;String&gt;&gt;</code> of names per query; other slots: 2D grid/graph BFS (Number of Islands style), array manipulation.</li>
+<li><strong>Approach:</strong> read return type/function signature; parse numeric strings with <code>stoll</code>; one pass per query is fine for typical N/Q (O(NQ)); if large, pre-sort by year/price with prefix structures — check constraints. Preserve input order of names within each result unless specified.</li>
+<li><strong>Practice:</strong> 25-minute timer on medium array/hash/string/grid questions; write function-only code, no <code>main</code> if platform gives signature; use 64-bit for prices/sums.</li>
+</ul>
+<h3 id="42-prompt-writing-20-minutes-r">4.2 Prompt writing — 20 minutes [R]</h3>
+<p>See §3.5. Practice with: security logs, banking transaction disputes, customer-support tickets, CSV cleanup. Always include schema, definitions, ordering/ties, malformed rows, output-only.</p>
+<h3 id="43-ai-assisted-repo-debugging-2530-min-r">4.3 AI-assisted repo debugging — 25–30 min [R]</h3>
+<ul>
+<li>Reported stack choices: <strong>React, Django, Node.js, Flask, Spring</strong> (varies); e-commerce delivery address wasn’t saved/displayed after order completion; config/README locked; assistant suggests files but may not find exact bug.</li>
+<li><strong>Method:</strong> reproduce flow → check browser Network tab (request payload/status/response) → frontend form/state/handler → API route/controller → validation/schema/ORM model/migration → DB row → render. Common bugs: missing field in request body, wrong property name (<code>address</code> vs <code>deliveryAddress</code>), controller not persisting, missing migration/column, serialization omission, wrong state update, async not awaited. Fix minimal files, run tests/build, check one hidden test.</li>
+<li><strong>Prep:</strong> build a small full-stack CRUD app in your chosen stack (React+Node/Express, Django, Flask, Spring Boot). Practise tracing a form → API → DB → UI flow in under 10 minutes.</li>
+</ul>
+<h3 id="44-feature-development-4045-min-r">4.4 Feature development — 40–45 min [R]</h3>
+<ul>
+<li>Reported: wallet app transaction list → add <strong>pagination, max 10 per page, Prev/Next, page numbers, API + frontend</strong>.</li>
+<li><strong>Backend:</strong> endpoint accepts <code>page</code>/<code>pageSize</code> (cap 10), returns <code>{items, page, pageSize, totalItems, totalPages}</code>; compute offset <code>(page-1)*size</code>; stable sort (e.g., <code>createdAt DESC, id DESC</code>); validate page bounds.</li>
+<li><strong>Frontend:</strong> state <code>page</code>, fetch on change, render items, Prev disabled at 1, Next disabled at last, page buttons, loading/error/empty states, keep total consistent.</li>
+<li><strong>Practice features:</strong> search/filter + debounce, sort, CRUD modal with validation, auth guard/role-based route, file upload, CSV export, infinite scroll awareness. Test end-to-end; keep changes scoped.</li>
+</ul>
+<hr />
+<h2 id="5-fifteen-fully-worked-solutions-c17">5. Fifteen Fully Worked Solutions (C++17)</h2>
+<h3 id="51-cod-01-minimum-category-replacements-r-on-o1">5.1 COD-01 Minimum Category Replacements [R] — O(N), O(1)</h3>
+<p>Count 1/2/3; answer <code>N - max(c1,c2,c3)</code>.</p>
+<pre><code class="language-cpp">int minReplacements(vector&lt;int&gt;&amp; a){ int c[4]={}; for(int x:a) c[x]++; return (int)a.size() - max({c[1],c[2],c[3]}); }
+</code></pre>
+<h3 id="52-cod-02-count-equal-pairs-r-on-average">5.2 COD-02 Count Equal Pairs [R] — O(N) average</h3>
+<p>Each value with frequency f contributes <code>f/2</code> pairs.</p>
+<pre><code class="language-cpp">long long countPairs(vector&lt;int&gt;&amp; a){ unordered_map&lt;int,int&gt; f; long long p=0; for(int x:a){ if(++f[x]%2==0) p++; } return p; }
+</code></pre>
+<h3 id="53-cod-03-next-greater-element-to-right-r-on-monotonic-stack">5.3 COD-03 Next Greater Element to right [R] — O(N) monotonic stack</h3>
+<p>Scan right→left; pop values ≤ current (strictly greater); top is answer; push index.</p>
+<pre><code class="language-cpp">vector&lt;int&gt; nextGreater(vector&lt;int&gt;&amp; a){ int n=a.size(); vector&lt;int&gt; ans(n,-1), st;
+  for(int i=n-1;i&gt;=0;--i){ while(!st.empty() &amp;&amp; a[st.back()]&lt;=a[i]) st.pop_back();
+    if(!st.empty()) ans[i]=a[st.back()]; st.push_back(i); } return ans; }
+</code></pre>
+<h3 id="54-cod-04-maximum-prime-subarray-sum-r-constraints-fixed-on2-s-log-log-s">5.4 COD-04 Maximum Prime Subarray Sum [R, constraints fixed] — O(N²+ S log log S)</h3>
+<p>If N ≤ 2000 and positive values: sieve primes up to total sum; check all subarray sums via running sum; update best prime. Re-read real constraints: if N is 10^5, a different insight is intended.</p>
+<pre><code class="language-cpp">long long maxPrimeSubarray(vector&lt;int&gt;&amp; a){
+  int n=a.size(); long long total=0; for(int x:a) total+=x;
+  vector&lt;bool&gt; isP(total+1,true); if(total&gt;=0) isP[0]=false; if(total&gt;=1) isP[1]=false;
+  for(long long p=2;p*p&lt;=total;++p) if(isP[p]) for(long long q=p*p;q&lt;=total;q+=p) isP[q]=false;
+  long long best=-1;
+  for(int i=0;i&lt;n;++i){ long long s=0; for(int j=i;j&lt;n;++j){ s+=a[j]; if(s&gt;best &amp;&amp; isP[s]) best=s; } }
+  return best;
+}
+</code></pre>
+<h3 id="55-cod-05-circular-route-cost-r-family-oq-o1">5.5 COD-05 Circular Route Cost [R family] — O(Q), O(1)</h3>
+<p>Total clockwise steps from <code>cur</code> to <code>t</code> on circle 1..N: <code>(t - cur + N) % N</code>; then <code>cur = t</code>.</p>
+<pre><code class="language-cpp">long long circularCost(long long n, vector&lt;long long&gt;&amp; targets){
+  long long cur=1, total=0; for(long long t:targets){ total += (t - cur + n) % n; cur=t; } return total;
+}
+</code></pre>
+<h3 id="56-cod-06-count-subarrays-with-sum-in-lr-r-family-on-positive-array">5.6 COD-06 Count Subarrays with Sum in [L,R] [R family] — O(N) positive array</h3>
+<p><code>countAtMost(X)</code> with two pointers; answer = <code>atMost(R) - atMost(L-1)</code>. For general (negative) arrays, use prefix sums + ordered map/Fenwick.</p>
+<pre><code class="language-cpp">long long atMost(vector&lt;int&gt;&amp; a, long long X){ if(X&lt;0) return 0; long long sum=0, ans=0; int l=0;
+  for(int r=0;r&lt;(int)a.size();++r){ sum+=a[r]; while(l&lt;=r &amp;&amp; sum&gt;X) sum-=a[l++]; ans += r-l+1; } return ans; }
+long long inRange(vector&lt;int&gt;&amp; a, long long L, long long R){ return atMost(a,R) - atMost(a,L-1); }
+</code></pre>
+<h3 id="57-cod-07-product-of-array-except-self-r-interview-on-o1-extra">5.7 COD-07 Product of Array Except Self [R interview] — O(N), O(1) extra</h3>
+<p>Store prefix products in <code>ans</code>; sweep right→left with running suffix.</p>
+<pre><code class="language-cpp">vector&lt;long long&gt; productExceptSelf(vector&lt;int&gt;&amp; a){ int n=a.size(); vector&lt;long long&gt; ans(n,1); long long p=1;
+  for(int i=0;i&lt;n;++i){ ans[i]=p; p*=a[i]; } p=1;
+  for(int i=n-1;i&gt;=0;--i){ ans[i]*=p; p*=a[i]; } return ans; }
+</code></pre>
+<h3 id="58-cod-08-group-anagrams-r-interview-onl-log-l-onl">5.8 COD-08 Group Anagrams [R interview] — O(N·L log L), O(N·L)</h3>
+<p>Key = sorted word (or 26-count string for O(N·L)). Map key → words.</p>
+<pre><code class="language-cpp">vector&lt;vector&lt;string&gt;&gt; groupAnagrams(vector&lt;string&gt;&amp; words){
+  unordered_map&lt;string, vector&lt;string&gt;&gt; mp;
+  for(auto &amp;w: words){ string k=w; sort(k.begin(),k.end()); mp[k].push_back(w); }
+  vector&lt;vector&lt;string&gt;&gt; res; for(auto &amp;[k,v]:mp) res.push_back(v); return res;
+}
+</code></pre>
+<h3 id="59-cod-09-third-largest-distinct-r-interview-on-o1">5.9 COD-09 Third Largest Distinct [R interview] — O(N), O(1)</h3>
+<p>Use sentinel <code>LLONG_MIN</code>; skip duplicates of first/second; return -1 if third unfilled.</p>
+<pre><code class="language-cpp">int thirdLargest(vector&lt;int&gt;&amp; a){ long long f=LLONG_MIN,s=LLONG_MIN,t=LLONG_MIN;
+  for(int x:a){ long long v=x; if(v==f||v==s) continue;
+    if(v&gt;f){ t=s; s=f; f=v; } else if(v&gt;s){ t=s; s=v; } else if(v&gt;t){ t=v; } }
+  return t==LLONG_MIN ? -1 : (int)t; }
+</code></pre>
+<h3 id="510-cod-10-second-minimum-in-on-r-interview-on-o1">5.10 COD-10 Second Minimum in O(N) [R interview] — O(N), O(1)</h3>
+<p>Track smallest and second smallest distinct; empty/single/equal cases → -1.</p>
+<pre><code class="language-cpp">int secondMin(vector&lt;int&gt;&amp; a){ long long m1=LLONG_MAX,m2=LLONG_MAX;
+  for(int x:a){ long long v=x; if(v&lt;m1){ m2=m1; m1=v; } else if(v&gt;m1 &amp;&amp; v&lt;m2){ m2=v; } }
+  return m2==LLONG_MAX ? -1 : (int)m2; }
+</code></pre>
+<h3 id="511-cod-11-final-coordinates-from-move-string-r-interview-on">5.11 COD-11 Final Coordinates from Move String [R interview] — O(N)</h3>
+<p>L/R change x; U/D change y (define sign convention in the question).</p>
+<pre><code class="language-cpp">pair&lt;int,int&gt; finalPos(string s){ int x=0,y=0;
+  for(char c:s){ if(c=='L') x--; else if(c=='R') x++; else if(c=='U') y++; else if(c=='D') y--; } return {x,y}; }
+</code></pre>
+<h3 id="512-cod-12-top-k-frequent-elements-on-log-k-on">5.12 COD-12 Top K Frequent Elements — O(N log K), O(N)</h3>
+<p>Count frequencies; min-heap of <code>(freq,value)</code> capped at K; remaining heap = top K.</p>
+<pre><code class="language-cpp">vector&lt;int&gt; topKFrequent(vector&lt;int&gt;&amp; a, int k){ unordered_map&lt;int,int&gt; f; for(int x:a) f[x]++;
+  priority_queue&lt;pair&lt;int,int&gt;, vector&lt;pair&lt;int,int&gt;&gt;, greater&lt;&gt;&gt; pq;
+  for(auto &amp;[v,c]:f){ pq.push({c,v}); if((int)pq.size()&gt;k) pq.pop(); }
+  vector&lt;int&gt; res; while(!pq.empty()){ res.push_back(pq.top().second); pq.pop(); } return res; }
+</code></pre>
+<h3 id="513-cod-13-longest-substring-without-repeating-characters-on">5.13 COD-13 Longest Substring Without Repeating Characters — O(N)</h3>
+<p><code>last[ch]</code> index; move <code>left = max(left, last[c]+1)</code> when repeated inside window.</p>
+<pre><code class="language-cpp">int longestUnique(string s){ vector&lt;int&gt; last(256,-1); int left=0, best=0;
+  for(int r=0;r&lt;(int)s.size();++r){ unsigned char c=s[r]; if(last[c]&gt;=left) left=last[c]+1; last[c]=r; best=max(best,r-left+1); }
+  return best; }
+</code></pre>
+<h3 id="514-cod-14-merge-intervals-on-log-n">5.14 COD-14 Merge Intervals — O(N log N)</h3>
+<p>Sort by start; merge when <code>next.l &lt;= cur.r</code> (use <code>&lt;</code> for strictly overlapping).</p>
+<pre><code class="language-cpp">vector&lt;vector&lt;int&gt;&gt; mergeIntervals(vector&lt;vector&lt;int&gt;&gt;&amp; in){ sort(in.begin(),in.end()); vector&lt;vector&lt;int&gt;&gt; res;
+  for(auto &amp;v:in){ if(res.empty() || res.back()[1] &lt; v[0]) res.push_back(v); else res.back()[1]=max(res.back()[1],v[1]); } return res; }
+</code></pre>
+<h3 id="515-cod-15-rotate-array-right-by-k-on-o1">5.15 COD-15 Rotate Array Right by K — O(N), O(1)</h3>
+<p><code>k %= n</code>; reverse all, reverse first k, reverse rest.</p>
+<pre><code class="language-cpp">void rotate(vector&lt;int&gt;&amp; a, int k){ int n=a.size(); if(n==0) return; k%=n;
+  reverse(a.begin(),a.end()); reverse(a.begin(),a.begin()+k); reverse(a.begin()+k,a.end()); }
+</code></pre>
+<hr />
+<h2 id="6-remaining-coding-question-list-pattern-approach-complexity">6. Remaining Coding Question List — Pattern, Approach &amp; Complexity</h2>
+<p>Use these as timed practice (25–30 min each). For AI-coding practice, write a 60–140-word prompt before coding.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Problem</th>
+<th>Pattern / approach</th>
+<th>Time / space</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COD-16</td>
+<td>Maximum Subarray (Kadane) + circular variant</td>
+<td>running best/current; circular = max(normal, total − minSubarray)</td>
+<td>O(N) / O(1)</td>
+</tr>
+<tr>
+<td>COD-17</td>
+<td>Two Sum / 3Sum / pair with target</td>
+<td>hash map for 2Sum; sort + two pointers for 3Sum, skip duplicates</td>
+<td>O(N) / O(N²)</td>
+</tr>
+<tr>
+<td>COD-18</td>
+<td>Longest subarray sum = K (positives; general)</td>
+<td>sliding window (positives); prefix sum + map of earliest index (general)</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-19</td>
+<td>Subarray sum divisible by K</td>
+<td>prefix sum mod K (handle negatives), count remainders</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-20</td>
+<td>Majority Element</td>
+<td>Boyer–Moore voting; verify if not guaranteed</td>
+<td>O(N), O(1)</td>
+</tr>
+<tr>
+<td>COD-21</td>
+<td>Trapping Rain Water / Container With Most Water</td>
+<td>prefix/suffix max or two pointers; container = two pointers moving shorter wall</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-22</td>
+<td>Search in Rotated Sorted Array (distinct/duplicates)</td>
+<td>binary search, identify sorted half; duplicates may force <code>lo++</code></td>
+<td>O(log N) avg</td>
+</tr>
+<tr>
+<td>COD-23</td>
+<td>Find Minimum in Rotated Sorted Array</td>
+<td>binary search compare mid with hi</td>
+<td>O(log N)</td>
+</tr>
+<tr>
+<td>COD-24</td>
+<td>Kth Largest Element</td>
+<td>min-heap size k O(N log k); quickselect average O(N)</td>
+<td>O(k) / O(N)</td>
+</tr>
+<tr>
+<td>COD-25</td>
+<td>Merge Two Sorted Arrays/Lists</td>
+<td>two pointers / dummy node</td>
+<td>O(n+m)</td>
+</tr>
+<tr>
+<td>COD-26</td>
+<td>Linked List: reverse, detect cycle, middle, nth from end</td>
+<td>prev/cur/next; fast-slow pointers; two passes or one pass</td>
+<td>O(N), O(1)</td>
+</tr>
+<tr>
+<td>COD-27</td>
+<td>Valid Palindrome / reverse words / anagram / char frequency</td>
+<td>two pointers + <code>isalnum</code>; hash/sorted signature</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-28</td>
+<td>First non-repeating character / count distinct duplicates</td>
+<td>frequency map with order or second pass</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-29</td>
+<td>Valid BST / kth smallest / LCA / diameter</td>
+<td>inorder bounds or inorder list; recursion postorder heights</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-30</td>
+<td>Level order / zigzag / right view / max depth</td>
+<td>BFS queue with level-size snapshot; or DFS depth</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-31</td>
+<td>Number of Islands / flood fill / rotten oranges</td>
+<td>BFS multi-source with time; mark visited on enqueue</td>
+<td>O(MN)</td>
+</tr>
+<tr>
+<td>COD-32</td>
+<td>Shortest path in grid / maze</td>
+<td>BFS 4-dir; distance = parent+1; early exit at target</td>
+<td>O(MN)</td>
+</tr>
+<tr>
+<td>COD-33</td>
+<td>Cycle in directed graph / course schedule</td>
+<td>Kahn topological sort or DFS colors; if processed &lt; nodes → cycle</td>
+<td>O(V+E)</td>
+</tr>
+<tr>
+<td>COD-34</td>
+<td>Clone graph / connected components</td>
+<td>hash map old→new + BFS/DFS; DSU for components</td>
+<td>O(V+E)</td>
+</tr>
+<tr>
+<td>COD-35</td>
+<td>Climbing stairs / house robber / min cost stairs</td>
+<td>1D DP rolling variables</td>
+<td>O(N), O(1)</td>
+</tr>
+<tr>
+<td>COD-36</td>
+<td>Coin change (min coins / number of ways)</td>
+<td>unbounded DP: min coins initialise INF, ways initialise dp[0]=1; loop coins outer for combinations</td>
+<td>O(amount×coins)</td>
+</tr>
+<tr>
+<td>COD-37</td>
+<td>0/1 knapsack / subset sum / partition equal subset</td>
+<td>DP capacity; 1D loop downward for 0/1; subset sum target = total/2</td>
+<td>O(N×W)</td>
+</tr>
+<tr>
+<td>COD-38</td>
+<td>LCS / edit distance / longest palindromic subsequence</td>
+<td>2D DP; edit distance transitions insert/delete/replace; palindrome via LCS with reverse or interval DP</td>
+<td>O(N²)</td>
+</tr>
+<tr>
+<td>COD-39</td>
+<td>LIS (longest increasing subsequence)</td>
+<td>patience tails + binary search (strict uses lower_bound)</td>
+<td>O(N log N)</td>
+</tr>
+<tr>
+<td>COD-40</td>
+<td>Spiral Matrix / Set Matrix Zeroes / rotate image</td>
+<td>boundary pointers; first row/col flags; transpose + reverse</td>
+<td>O(MN)</td>
+</tr>
+<tr>
+<td>COD-41</td>
+<td>Trapping/Stock: Best Time to Buy &amp; Sell Stock</td>
+<td>running minimum; single pass</td>
+<td>O(N), O(1)</td>
+</tr>
+<tr>
+<td>COD-42</td>
+<td>Sorting: custom comparator, sort colors (Dutch flag), merge sort count</td>
+<td>comparator <code>a&lt;b</code>; three pointers for 0/1/2; merge counting inversion</td>
+<td>O(N log N)</td>
+</tr>
+<tr>
+<td>COD-43</td>
+<td>Count subarrays with sum = K (negatives)</td>
+<td>prefix map initialised <code>{0:1}</code>; add count then increment</td>
+<td>O(N)</td>
+</tr>
+<tr>
+<td>COD-44</td>
+<td>Binary search on answer: ship packages / split array / allocate books</td>
+<td>monotonic feasibility check + binary search range</td>
+<td>O(N log sum)</td>
+</tr>
+<tr>
+<td>COD-45</td>
+<td>SQL live: find duplicates / dept above average / customers with no orders / consecutive seat numbers</td>
+<td><code>GROUP BY HAVING COUNT&gt;1</code>; window AVG; anti-join; self-join with <code>id - ROW_NUMBER()</code> grouping</td>
+<td>depends</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Low-confidence recall note (COD-33 variant):</strong> one 2026 candidate recalled “students in groups 1/2/3, arrange same group together with minimum swaps; sample <code>1 3 2 2 2 1 2 3</code> → 5”. The operation (adjacent swaps vs arbitrary swaps vs replacements) is unclear and the sample could not be reproduced from simple frequency logic. If you see a grouping question, read the exact operation and constraints; for minimum adjacent swaps to group all 1s together, use positions of 1s: <code>sum |pos[i] - pos[mid]|</code> adjusted for grouped offsets (median). For arbitrary swaps between two groups, count mismatched positions. Don’t memorise “5”.</p>
+<hr />
+<h2 id="7-coding-round-revision-sheet">7. Coding Round Revision Sheet</h2>
+<ul>
+<li><strong>Debugging:</strong> contract → trace sample → first divergence → bug family → minimal patch → edge sweep. Watch <code>&lt;</code> vs <code>&lt;=</code>, resets, updates, direction, empty/base, overflow, visited marking.</li>
+<li><strong>AI coding:</strong> understand → choose approach → 60–140 word prompt (I/O, constraints, data structure, complexity, edge cases, code only) → check language → sample + edges → minimal follow-up with exact failing input/expected/actual → submit.</li>
+<li><strong>DSA 25 min/higher package:</strong> read signature/return type; check constraints for complexity; handle large sums with <code>long long</code>; test empty/single/duplicates; don’t print debug output.</li>
+<li><strong>Repo debugging:</strong> network tab → API → DB/ORM → UI state; check payload field names, serialization, validation, migration.</li>
+<li><strong>Feature build:</strong> API contract + pagination + UI states (loading/empty/error/disabled buttons); test complete flow.</li>
+<li><strong>Prompt writing:</strong> role, input schema, definitions (ties/ordering), strict output format, no prose, malformed/no-data behavior, one example.</li>
+</ul>
+<p><em>End of Coding Deep Notes.</em></p>
+<div class="footer"><span>Exceller 2027 Deep Notes · independent study compilation</span><span>No official or leaked questions · verify with your college/Superset instructions</span></div>
+</div></body></html>
