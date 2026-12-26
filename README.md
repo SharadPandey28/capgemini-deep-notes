@@ -9,6 +9,7 @@ Standalone study documents, separate from the interactive **Prep Lab** site.
 - **AI Literacy Deep Notes + 40 MCQs:** `/01_AI_Literacy_Deep_Notes.html`
 - **Technical Deep Notes + 45 MCQs:** `/02_Technical_Deep_Notes.html`
 - **Coding Rounds Playbook (20 debugging drills + 15 solutions + 45-question index):** `/03_Coding_Deep_Notes.html`
+- **English Communication — Round 1 (recalls, rules, speaking/writing templates + 24-Q bank):** `/04_English_Communication_Deep_Notes.html`
 
 Printable PDFs are in [`pdf/`](pdf/). Markdown sources (`*.md`) are in this repository root for editing/printing.
 

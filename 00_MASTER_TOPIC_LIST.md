@@ -12,6 +12,24 @@
 
 ---
 
+## 0. English Communication — Round 1 (online from home, ≈30–60 min)
+
+| # | Topic / skill | Status | Priority | Deep notes |
+|---|---|---|---|---|
+| E01 | Grammar / sentence correction: SVA, modifiers, pronouns, relative pronouns, countable/uncountable, tenses, articles, prepositions, comparatives, parallelism, conditionals, reported speech, redundancy | [R] | P0 | `04_English_Communication_Deep_Notes.md` §2 |
+| E02 | Reading comprehension: main idea, detail, inference, purpose, tone, NOT/EXCEPT | [R] | P0 | §3 |
+| E03 | Listening: conversation/short talk; gist, names, numbers, reasons, comparisons, final decision | [R] | P0 | §4 |
+| E04 | Speaking: 2 prompts × 60–90 s; mistake/lesson, future of collaboration, image comparison, opinion/workplace | [R] | P0 | §5 |
+| E05 | Writing: vacation-handover email, status email/update, client escalation/workaround, bug report, meeting follow-up; 50–100 words | [R] | P0 | §6 |
+| E06 | Situational judgement: scope creep, missing context, conflicting priorities, owning mistakes, handoff, ambiguity, unsafe shortcut | [R] | P0 | §7 |
+| E07 | Exam-day timing, proctoring & environment (camera/mic/screen, Safe Exam Browser, one overall timer) | [R]/[A] | P0 | §10 |
+| E08 | Vocabulary/confusables, active voice, concision, professional tone, proofreading under time | [A] | P1 | §2, §6 |
+| E09 | Pronunciation, fillers, fluency under pressure, image-description vocabulary | [A] | P1 | §5 |
+
+**Communication practice bank:** 24 questions with answers in `04_English_Communication_Deep_Notes.md` §9; interactive Prep Lab adds **38 MCQs + 6 writing labs + 8 speaking prompts + 30-min simulation** on the live site.
+
+---
+
 ## 1. AI Literacy — 20 MCQs (core OA) + AI answers in interviews
 
 | # | Topic / subtopic | Status | Priority | Deep notes section |
